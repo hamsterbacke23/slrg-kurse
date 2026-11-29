@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-11-29T00:06:21+0000",
-  "count": 841,
+  "scraped_at": "2026-11-29T08:01:08+0000",
+  "count": 837,
   "courses": [
     {
       "key": "103064",
@@ -549,20 +549,6 @@
       "lng": 8.10302734375
     },
     {
-      "key": "103216",
-      "category": "WK BLS-AED",
-      "city": "Plan-les-Ouates",
-      "first_date": "2026-11-17",
-      "last_date": "2026-11-17",
-      "company": "SSS Genève",
-      "participation_max": 8,
-      "registered": 5,
-      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=103216",
-      "canton": "GE",
-      "lat": 46.16372299194336,
-      "lng": 6.119792938232422
-    },
-    {
       "key": "104845",
       "category": "Modul BLS-AED",
       "city": "Wattwil",
@@ -717,34 +703,6 @@
       "lng": null
     },
     {
-      "key": "99916",
-      "category": "Modul BLS-AED",
-      "city": "Riva San Vitale",
-      "first_date": "2026-11-28",
-      "last_date": "2026-11-28",
-      "company": "Società Svizzera di Salvataggio Mendrisiotto",
-      "participation_max": 6,
-      "registered": 3,
-      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=99916",
-      "canton": "TI",
-      "lat": 45.9117317199707,
-      "lng": 8.964438438415527
-    },
-    {
-      "key": "99938",
-      "category": "WK BLS-AED",
-      "city": "Riva San Vitale",
-      "first_date": "2026-11-28",
-      "last_date": "2026-11-28",
-      "company": "Società Svizzera di Salvataggio Mendrisiotto",
-      "participation_max": 9,
-      "registered": 9,
-      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=99938",
-      "canton": "TI",
-      "lat": 45.9117317199707,
-      "lng": 8.964438438415527
-    },
-    {
       "key": "100908",
       "category": "WK BLS-AED",
       "city": "Zug",
@@ -883,20 +841,6 @@
       "canton": "AG",
       "lat": 47.41796112060547,
       "lng": 8.362970352172852
-    },
-    {
-      "key": "103586",
-      "category": "WK Pool Plus",
-      "city": "Le Sentier",
-      "first_date": "2026-11-29",
-      "last_date": "2026-11-29",
-      "company": "SSS Vallée de Joux",
-      "participation_max": 1,
-      "registered": 1,
-      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=103586",
-      "canton": "VD",
-      "lat": 46.60649871826172,
-      "lng": 6.231893062591553
     },
     {
       "key": "104257",
@@ -11777,5 +11721,5 @@
       "lng": null
     }
   ],
-  "geocoded_at": "2026-11-29T00:06:21+0000"
+  "geocoded_at": "2026-11-29T08:01:08+0000"
 }
