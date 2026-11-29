@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-11-29T17:13:56+0000",
-  "count": 835,
+  "scraped_at": "2026-11-29T23:23:25+0000",
+  "count": 873,
   "courses": [
     {
       "key": "103064",
@@ -612,25 +612,11 @@
       "last_date": "2026-11-21",
       "company": "SLRG Basel",
       "participation_max": 14,
-      "registered": 10,
+      "registered": 11,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104494",
       "canton": "BS",
       "lat": 47.58074951171875,
       "lng": 7.65354061126709
-    },
-    {
-      "key": "104735",
-      "category": "Brevet Plus Pool",
-      "city": "Mels",
-      "first_date": "2026-11-21",
-      "last_date": "2026-11-28",
-      "company": "SLRG Sarganserland",
-      "participation_max": 12,
-      "registered": 1,
-      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104735",
-      "canton": "SG",
-      "lat": 47.00428009033203,
-      "lng": 9.317394256591797
     },
     {
       "key": "103613",
@@ -1060,7 +1046,7 @@
       "last_date": "2026-12-03",
       "company": "SLRG Höngg",
       "participation_max": 14,
-      "registered": 14,
+      "registered": 13,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=99569",
       "canton": "ZH",
       "lat": 47.37721252441406,
@@ -1732,7 +1718,7 @@
       "last_date": "2026-12-13",
       "company": "SSS Genève",
       "participation_max": 16,
-      "registered": 15,
+      "registered": 16,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104314",
       "canton": "VD",
       "lat": 46.55949401855469,
@@ -2012,7 +1998,7 @@
       "last_date": "2026-12-17",
       "company": "SSS Neuchâtel",
       "participation_max": 12,
-      "registered": 7,
+      "registered": 8,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104843",
       "canton": "NE",
       "lat": 47.020973205566406,
@@ -2376,7 +2362,7 @@
       "last_date": "2026-12-20",
       "company": "SSS Meyrin",
       "participation_max": 12,
-      "registered": 8,
+      "registered": 9,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104869",
       "canton": "GE",
       "lat": 46.232147216796875,
@@ -2460,7 +2446,7 @@
       "last_date": "2027-01-03",
       "company": "SLRG Rafzerfeld",
       "participation_max": 12,
-      "registered": 5,
+      "registered": 8,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=99301",
       "canton": null,
       "lat": null,
@@ -2474,7 +2460,7 @@
       "last_date": "2027-01-03",
       "company": "SLRG Rafzerfeld",
       "participation_max": 10,
-      "registered": 2,
+      "registered": 3,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=103496",
       "canton": null,
       "lat": null,
@@ -2726,7 +2712,7 @@
       "last_date": "2027-01-09",
       "company": "SLRG Pfäffikon",
       "participation_max": 12,
-      "registered": 5,
+      "registered": 6,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=103583",
       "canton": "ZH",
       "lat": 47.37028121948242,
@@ -3053,6 +3039,20 @@
       "canton": "VD",
       "lat": 46.52865219116211,
       "lng": 6.638521671295166
+    },
+    {
+      "key": "104922",
+      "category": "Brevet Basis Pool",
+      "city": "",
+      "first_date": "2027-01-11",
+      "last_date": "2027-01-21",
+      "company": "SLRG Sektion Luzern",
+      "participation_max": 12,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104922",
+      "canton": null,
+      "lat": null,
+      "lng": null
     },
     {
       "key": "104967",
@@ -3475,6 +3475,48 @@
       "lng": 8.805781364440918
     },
     {
+      "key": "104926",
+      "category": "Brevet Basis Pool",
+      "city": "Luzern",
+      "first_date": "2027-01-18",
+      "last_date": "2027-01-28",
+      "company": "SLRG Sektion Luzern",
+      "participation_max": 12,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104926",
+      "canton": "LU",
+      "lat": 47.05473327636719,
+      "lng": 8.300894737243652
+    },
+    {
+      "key": "104927",
+      "category": "Brevet Plus Pool",
+      "city": "Luzern",
+      "first_date": "2027-01-18",
+      "last_date": "2027-01-28",
+      "company": "SLRG Sektion Luzern",
+      "participation_max": 12,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104927",
+      "canton": "LU",
+      "lat": 47.05473327636719,
+      "lng": 8.300894737243652
+    },
+    {
+      "key": "104928",
+      "category": "Modul BLS-AED",
+      "city": "Luzern",
+      "first_date": "2027-01-18",
+      "last_date": "2027-01-28",
+      "company": "SLRG Sektion Luzern",
+      "participation_max": 12,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104928",
+      "canton": "LU",
+      "lat": 47.05473327636719,
+      "lng": 8.300894737243652
+    },
+    {
       "key": "104255",
       "category": "Brevet Basis Pool",
       "city": "",
@@ -3543,6 +3585,20 @@
       "canton": "BL",
       "lat": 47.51921463012695,
       "lng": 7.545316219329834
+    },
+    {
+      "key": "105017",
+      "category": "WK BLS-AED",
+      "city": "",
+      "first_date": "2027-01-21",
+      "last_date": "2027-01-21",
+      "company": "SLRG Sektion Luzern",
+      "participation_max": 6,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105017",
+      "canton": null,
+      "lat": null,
+      "lng": null
     },
     {
       "key": "105072",
@@ -3636,7 +3692,7 @@
       "last_date": "2027-01-23",
       "company": "SLRG Aarau",
       "participation_max": 8,
-      "registered": 7,
+      "registered": 8,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104047",
       "canton": "AG",
       "lat": 47.39103698730469,
@@ -3874,7 +3930,7 @@
       "last_date": "2027-03-01",
       "company": "SSS Delémont",
       "participation_max": 12,
-      "registered": 2,
+      "registered": 3,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104338",
       "canton": "JU",
       "lat": 47.37165451049805,
@@ -4826,7 +4882,7 @@
       "last_date": "2027-02-20",
       "company": "SLRG Winterthur",
       "participation_max": 20,
-      "registered": 8,
+      "registered": 9,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104232",
       "canton": "ZH",
       "lat": 47.37721252441406,
@@ -5386,7 +5442,7 @@
       "last_date": "2027-03-06",
       "company": "SLRG Appenzell",
       "participation_max": 12,
-      "registered": 0,
+      "registered": 1,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105095",
       "canton": "AI",
       "lat": 47.33292770385742,
@@ -5414,7 +5470,7 @@
       "last_date": "2027-03-06",
       "company": "SLRG Appenzell",
       "participation_max": 12,
-      "registered": 1,
+      "registered": 2,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105097",
       "canton": "AI",
       "lat": 47.33292770385742,
@@ -5489,6 +5545,20 @@
       "canton": "ZG",
       "lat": 47.127777099609375,
       "lng": 8.643309593200684
+    },
+    {
+      "key": "104921",
+      "category": "Brevet Basis Pool",
+      "city": "",
+      "first_date": "2027-03-08",
+      "last_date": "2027-03-18",
+      "company": "SLRG Sektion Luzern",
+      "participation_max": 12,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104921",
+      "canton": null,
+      "lat": null,
+      "lng": null
     },
     {
       "key": "105078",
@@ -5729,6 +5799,20 @@
       "lng": 7.597878456115723
     },
     {
+      "key": "105016",
+      "category": "WK BLS-AED",
+      "city": "",
+      "first_date": "2027-03-13",
+      "last_date": "2027-03-13",
+      "company": "SLRG Sektion Luzern",
+      "participation_max": 6,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105016",
+      "canton": null,
+      "lat": null,
+      "lng": null
+    },
+    {
       "key": "104628",
       "category": "Brevet Basis Pool",
       "city": "St-Légier-La Chiésaz",
@@ -5797,6 +5881,48 @@
       "canton": "BL",
       "lat": 47.51921463012695,
       "lng": 7.545316219329834
+    },
+    {
+      "key": "104929",
+      "category": "Modul BLS-AED",
+      "city": "Luzern",
+      "first_date": "2027-03-15",
+      "last_date": "2027-03-25",
+      "company": "SLRG Sektion Luzern",
+      "participation_max": 12,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104929",
+      "canton": "LU",
+      "lat": 47.05473327636719,
+      "lng": 8.300894737243652
+    },
+    {
+      "key": "104930",
+      "category": "Brevet Plus Pool",
+      "city": "Luzern",
+      "first_date": "2027-03-15",
+      "last_date": "2027-03-25",
+      "company": "SLRG Sektion Luzern",
+      "participation_max": 12,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104930",
+      "canton": "LU",
+      "lat": 47.05473327636719,
+      "lng": 8.300894737243652
+    },
+    {
+      "key": "104931",
+      "category": "Brevet Basis Pool",
+      "city": "Luzern",
+      "first_date": "2027-03-15",
+      "last_date": "2027-03-25",
+      "company": "SLRG Sektion Luzern",
+      "participation_max": 12,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104931",
+      "canton": "LU",
+      "lat": 47.05473327636719,
+      "lng": 8.300894737243652
     },
     {
       "key": "103759",
@@ -6821,6 +6947,34 @@
       "lng": 7.9496259689331055
     },
     {
+      "key": "104942",
+      "category": "WK Pool Plus",
+      "city": "",
+      "first_date": "2027-04-15",
+      "last_date": "2027-04-15",
+      "company": "SLRG Sektion Luzern",
+      "participation_max": 12,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104942",
+      "canton": null,
+      "lat": null,
+      "lng": null
+    },
+    {
+      "key": "104943",
+      "category": "WK Pool Basis",
+      "city": "Luzern",
+      "first_date": "2027-04-15",
+      "last_date": "2027-04-15",
+      "company": "SLRG Sektion Luzern",
+      "participation_max": 2,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104943",
+      "canton": "LU",
+      "lat": 47.05473327636719,
+      "lng": 8.300894737243652
+    },
+    {
       "key": "101666",
       "category": "Brevet Basis Pool",
       "city": "",
@@ -7127,6 +7281,20 @@
       "canton": "ZH",
       "lat": 47.49905014038086,
       "lng": 8.720227241516113
+    },
+    {
+      "key": "105015",
+      "category": "WK BLS-AED",
+      "city": "",
+      "first_date": "2027-04-22",
+      "last_date": "2027-04-22",
+      "company": "SLRG Sektion Luzern",
+      "participation_max": 6,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105015",
+      "canton": null,
+      "lat": null,
+      "lng": null
     },
     {
       "key": "104443",
@@ -7493,6 +7661,20 @@
       "lng": 6.638521671295166
     },
     {
+      "key": "105018",
+      "category": "WK BLS-AED",
+      "city": "",
+      "first_date": "2027-05-05",
+      "last_date": "2027-05-05",
+      "company": "SLRG Sektion Luzern",
+      "participation_max": 6,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105018",
+      "canton": null,
+      "lat": null,
+      "lng": null
+    },
+    {
       "key": "103707",
       "category": "Modul See",
       "city": "Arbon",
@@ -7500,7 +7682,7 @@
       "last_date": "2027-05-06",
       "company": "Pädagogische Hochschule St. Gallen",
       "participation_max": 10,
-      "registered": 8,
+      "registered": 9,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=103707",
       "canton": "TG",
       "lat": 47.51548385620117,
@@ -7591,6 +7773,20 @@
       "lng": 9.425399780273438
     },
     {
+      "key": "104923",
+      "category": "Brevet Basis Pool",
+      "city": "",
+      "first_date": "2027-05-10",
+      "last_date": "2027-05-20",
+      "company": "SLRG Sektion Luzern",
+      "participation_max": 12,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104923",
+      "canton": null,
+      "lat": null,
+      "lng": null
+    },
+    {
       "key": "104026",
       "category": "WK BLS-AED",
       "city": "Winterthur",
@@ -7631,6 +7827,20 @@
       "canton": "ZH",
       "lat": 47.37721252441406,
       "lng": 8.527311325073242
+    },
+    {
+      "key": "105039",
+      "category": "Modul See",
+      "city": "Ebikon",
+      "first_date": "2027-05-13",
+      "last_date": "2027-05-20",
+      "company": "SLRG Sektion Luzern",
+      "participation_max": 14,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105039",
+      "canton": "LU",
+      "lat": 47.079551696777344,
+      "lng": 8.333163261413574
     },
     {
       "key": "103708",
@@ -7815,6 +8025,20 @@
       "lng": null
     },
     {
+      "key": "105040",
+      "category": "Modul See",
+      "city": "Ebikon",
+      "first_date": "2027-05-22",
+      "last_date": "2027-06-12",
+      "company": "SLRG Sektion Luzern",
+      "participation_max": 14,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105040",
+      "canton": "LU",
+      "lat": 47.079551696777344,
+      "lng": 8.333163261413574
+    },
+    {
       "key": "103513",
       "category": "WK See",
       "city": "Zug",
@@ -7897,6 +8121,20 @@
       "canton": "AG",
       "lat": 47.39103698730469,
       "lng": 8.046090126037598
+    },
+    {
+      "key": "105026",
+      "category": "WK Fluss",
+      "city": "",
+      "first_date": "2027-05-25",
+      "last_date": "2027-05-25",
+      "company": "SLRG Sektion Luzern",
+      "participation_max": 12,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105026",
+      "canton": null,
+      "lat": null,
+      "lng": null
     },
     {
       "key": "104804",
@@ -8151,6 +8389,20 @@
       "lng": 8.046090126037598
     },
     {
+      "key": "105022",
+      "category": "Modul Fluss",
+      "city": "Luzern",
+      "first_date": "2027-06-02",
+      "last_date": "2027-06-05",
+      "company": "SLRG Sektion Luzern",
+      "participation_max": 12,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105022",
+      "canton": "LU",
+      "lat": 47.05473327636719,
+      "lng": 8.300894737243652
+    },
+    {
       "key": "104012",
       "category": "Brevet Basis Pool",
       "city": "Winterthur",
@@ -8177,6 +8429,20 @@
       "canton": null,
       "lat": null,
       "lng": null
+    },
+    {
+      "key": "104944",
+      "category": "WK Pool Basis",
+      "city": "Luzern",
+      "first_date": "2027-06-03",
+      "last_date": "2027-06-03",
+      "company": "SLRG Sektion Luzern",
+      "participation_max": 2,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104944",
+      "canton": "LU",
+      "lat": 47.05473327636719,
+      "lng": 8.300894737243652
     },
     {
       "key": "104945",
@@ -8312,7 +8578,7 @@
       "last_date": "2027-06-27",
       "company": "SLRG Region Zürich",
       "participation_max": 15,
-      "registered": 7,
+      "registered": 8,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104161",
       "canton": "GL",
       "lat": 47.1209716796875,
@@ -8415,6 +8681,62 @@
       "canton": "AG",
       "lat": 47.41796112060547,
       "lng": 8.362970352172852
+    },
+    {
+      "key": "104932",
+      "category": "Brevet Basis Pool",
+      "city": "Luzern",
+      "first_date": "2027-06-07",
+      "last_date": "2027-06-17",
+      "company": "SLRG Sektion Luzern",
+      "participation_max": 12,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104932",
+      "canton": "LU",
+      "lat": 47.05473327636719,
+      "lng": 8.300894737243652
+    },
+    {
+      "key": "104933",
+      "category": "Brevet Plus Pool",
+      "city": "Luzern",
+      "first_date": "2027-06-07",
+      "last_date": "2027-06-17",
+      "company": "SLRG Sektion Luzern",
+      "participation_max": 12,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104933",
+      "canton": "LU",
+      "lat": 47.05473327636719,
+      "lng": 8.300894737243652
+    },
+    {
+      "key": "104934",
+      "category": "Modul BLS-AED",
+      "city": "Luzern",
+      "first_date": "2027-06-07",
+      "last_date": "2027-06-17",
+      "company": "SLRG Sektion Luzern",
+      "participation_max": 12,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104934",
+      "canton": "LU",
+      "lat": 47.05473327636719,
+      "lng": 8.300894737243652
+    },
+    {
+      "key": "105027",
+      "category": "WK Fluss",
+      "city": "",
+      "first_date": "2027-06-10",
+      "last_date": "2027-06-10",
+      "company": "SLRG Sektion Luzern",
+      "participation_max": 12,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105027",
+      "canton": null,
+      "lat": null,
+      "lng": null
     },
     {
       "key": "103750",
@@ -8667,6 +8989,20 @@
       "canton": "AG",
       "lat": 47.41796112060547,
       "lng": 8.362970352172852
+    },
+    {
+      "key": "105041",
+      "category": "Modul See",
+      "city": "Ebikon",
+      "first_date": "2027-06-14",
+      "last_date": "2027-06-24",
+      "company": "SLRG Sektion Luzern",
+      "participation_max": 14,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105041",
+      "canton": "LU",
+      "lat": 47.079551696777344,
+      "lng": 8.333163261413574
     },
     {
       "key": "103723",
@@ -8935,6 +9271,20 @@
       "lng": 8.521272659301758
     },
     {
+      "key": "105028",
+      "category": "WK Fluss",
+      "city": "",
+      "first_date": "2027-06-26",
+      "last_date": "2027-06-26",
+      "company": "SLRG Sektion Luzern",
+      "participation_max": 12,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105028",
+      "canton": null,
+      "lat": null,
+      "lng": null
+    },
+    {
       "key": "103517",
       "category": "WK Fluss",
       "city": "Luzern",
@@ -9173,6 +9523,34 @@
       "lng": null
     },
     {
+      "key": "105042",
+      "category": "Modul See",
+      "city": "Ebikon",
+      "first_date": "2027-07-08",
+      "last_date": "2027-07-13",
+      "company": "SLRG Sektion Luzern",
+      "participation_max": 14,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105042",
+      "canton": "LU",
+      "lat": 47.079551696777344,
+      "lng": 8.333163261413574
+    },
+    {
+      "key": "105023",
+      "category": "Modul Fluss",
+      "city": "Luzern",
+      "first_date": "2027-07-09",
+      "last_date": "2027-07-10",
+      "company": "SLRG Sektion Luzern",
+      "participation_max": 12,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105023",
+      "canton": "LU",
+      "lat": 47.05473327636719,
+      "lng": 8.300894737243652
+    },
+    {
       "key": "104547",
       "category": "Brevet Plus Pool",
       "city": "",
@@ -9313,6 +9691,20 @@
       "lng": 7.7250237464904785
     },
     {
+      "key": "105030",
+      "category": "WK Fluss",
+      "city": "",
+      "first_date": "2027-08-12",
+      "last_date": "2027-08-12",
+      "company": "SLRG Sektion Luzern",
+      "participation_max": 12,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105030",
+      "canton": null,
+      "lat": null,
+      "lng": null
+    },
+    {
       "key": "104659",
       "category": "Modul Expert Fluss",
       "city": "Brugg AG",
@@ -9339,6 +9731,20 @@
       "canton": "AG",
       "lat": 47.41796112060547,
       "lng": 8.362970352172852
+    },
+    {
+      "key": "104924",
+      "category": "Brevet Basis Pool",
+      "city": "",
+      "first_date": "2027-08-16",
+      "last_date": "2027-08-26",
+      "company": "SLRG Sektion Luzern",
+      "participation_max": 12,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104924",
+      "canton": null,
+      "lat": null,
+      "lng": null
     },
     {
       "key": "103724",
@@ -9761,6 +10167,20 @@
       "lng": 8.781831741333008
     },
     {
+      "key": "105024",
+      "category": "Modul Fluss",
+      "city": "Luzern",
+      "first_date": "2027-09-01",
+      "last_date": "2027-09-04",
+      "company": "SLRG Sektion Luzern",
+      "participation_max": 12,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105024",
+      "canton": "LU",
+      "lat": 47.05473327636719,
+      "lng": 8.300894737243652
+    },
+    {
       "key": "104108",
       "category": "Brevet Basis Pool",
       "city": "Aarau",
@@ -9787,6 +10207,48 @@
       "canton": "VD",
       "lat": 46.4063606262207,
       "lng": 6.953111171722412
+    },
+    {
+      "key": "104935",
+      "category": "Modul BLS-AED",
+      "city": "Luzern",
+      "first_date": "2027-09-06",
+      "last_date": "2027-09-16",
+      "company": "SLRG Sektion Luzern",
+      "participation_max": 12,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104935",
+      "canton": "LU",
+      "lat": 47.05473327636719,
+      "lng": 8.300894737243652
+    },
+    {
+      "key": "104936",
+      "category": "Brevet Plus Pool",
+      "city": "Luzern",
+      "first_date": "2027-09-06",
+      "last_date": "2027-09-16",
+      "company": "SLRG Sektion Luzern",
+      "participation_max": 12,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104936",
+      "canton": "LU",
+      "lat": 47.05473327636719,
+      "lng": 8.300894737243652
+    },
+    {
+      "key": "104937",
+      "category": "Brevet Basis Pool",
+      "city": "Luzern",
+      "first_date": "2027-09-06",
+      "last_date": "2027-09-16",
+      "company": "SLRG Sektion Luzern",
+      "participation_max": 12,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104937",
+      "canton": "LU",
+      "lat": 47.05473327636719,
+      "lng": 8.300894737243652
     },
     {
       "key": "104134",
@@ -9843,6 +10305,20 @@
       "canton": "GR",
       "lat": 46.83235549926758,
       "lng": 9.516542434692383
+    },
+    {
+      "key": "104866",
+      "category": "Brevet Basis Pool",
+      "city": "Weinfelden",
+      "first_date": "2027-09-11",
+      "last_date": "2027-09-18",
+      "company": "SLRG Weinfelden",
+      "participation_max": 12,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104866",
+      "canton": "TG",
+      "lat": 47.56858444213867,
+      "lng": 9.105485916137695
     },
     {
       "key": "105105",
@@ -10391,6 +10867,20 @@
       "lng": 8.362970352172852
     },
     {
+      "key": "104925",
+      "category": "Brevet Basis Pool",
+      "city": "",
+      "first_date": "2027-10-11",
+      "last_date": "2027-10-21",
+      "company": "SLRG Sektion Luzern",
+      "participation_max": 12,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104925",
+      "canton": null,
+      "lat": null,
+      "lng": null
+    },
+    {
       "key": "103732",
       "category": "WK BLS-AED",
       "city": "Zürich",
@@ -10585,6 +11075,34 @@
       "canton": "LU",
       "lat": 47.229347229003906,
       "lng": 7.9496259689331055
+    },
+    {
+      "key": "105020",
+      "category": "WK BLS-AED",
+      "city": "",
+      "first_date": "2027-10-23",
+      "last_date": "2027-10-23",
+      "company": "SLRG Sektion Luzern",
+      "participation_max": 6,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105020",
+      "canton": null,
+      "lat": null,
+      "lng": null
+    },
+    {
+      "key": "105025",
+      "category": "Modul BLS-AED",
+      "city": "",
+      "first_date": "2027-10-23",
+      "last_date": "2027-10-23",
+      "company": "SLRG Sektion Luzern",
+      "participation_max": 2,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105025",
+      "canton": null,
+      "lat": null,
+      "lng": null
     },
     {
       "key": "104548",
@@ -11175,6 +11693,20 @@
       "lng": null
     },
     {
+      "key": "105021",
+      "category": "WK BLS-AED",
+      "city": "",
+      "first_date": "2027-11-22",
+      "last_date": "2027-11-22",
+      "company": "SLRG Sektion Luzern",
+      "participation_max": 6,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105021",
+      "canton": null,
+      "lat": null,
+      "lng": null
+    },
+    {
       "key": "104334",
       "category": "Modul BLS-AED",
       "city": "Aarau",
@@ -11693,5 +12225,5 @@
       "lng": null
     }
   ],
-  "geocoded_at": "2026-11-29T17:13:56+0000"
+  "geocoded_at": "2026-11-29T23:23:25+0000"
 }
