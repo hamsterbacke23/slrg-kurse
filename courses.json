@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-11-28T18:37:56+0000",
-  "count": 850,
+  "scraped_at": "2026-11-29T00:06:21+0000",
+  "count": 841,
   "courses": [
     {
       "key": "103064",
@@ -703,34 +703,6 @@
       "lng": 6.92034387588501
     },
     {
-      "key": "105061",
-      "category": "Modul BLS-AED",
-      "city": "",
-      "first_date": "2026-11-26",
-      "last_date": "2026-11-26",
-      "company": "SLRG Oberwil",
-      "participation_max": 9,
-      "registered": 5,
-      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105061",
-      "canton": null,
-      "lat": null,
-      "lng": null
-    },
-    {
-      "key": "104503",
-      "category": "Modul BLS-AED",
-      "city": "Oberuzwil",
-      "first_date": "2026-11-27",
-      "last_date": "2026-11-28",
-      "company": "SLRG Wil",
-      "participation_max": 20,
-      "registered": 12,
-      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104503",
-      "canton": "SG",
-      "lat": 47.41975021362305,
-      "lng": 9.143709182739258
-    },
-    {
       "key": "104560",
       "category": "WK BLS-AED",
       "city": "",
@@ -801,48 +773,6 @@
       "lng": 8.521272659301758
     },
     {
-      "key": "101726",
-      "category": "WK Pool Basis",
-      "city": "Gossau SG",
-      "first_date": "2026-11-28",
-      "last_date": "2026-11-28",
-      "company": "SLRG Toggenburg",
-      "participation_max": 1,
-      "registered": 1,
-      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=101726",
-      "canton": "SG",
-      "lat": 47.42510986328125,
-      "lng": 9.262721061706543
-    },
-    {
-      "key": "101727",
-      "category": "WK Pool Plus",
-      "city": "Gossau SG",
-      "first_date": "2026-11-28",
-      "last_date": "2026-11-28",
-      "company": "SLRG Toggenburg",
-      "participation_max": 11,
-      "registered": 11,
-      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=101727",
-      "canton": "SG",
-      "lat": 47.42510986328125,
-      "lng": 9.262721061706543
-    },
-    {
-      "key": "101728",
-      "category": "WK Pool Pro",
-      "city": "Gossau SG",
-      "first_date": "2026-11-28",
-      "last_date": "2026-11-28",
-      "company": "SLRG Toggenburg",
-      "participation_max": 0,
-      "registered": 0,
-      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=101728",
-      "canton": "SG",
-      "lat": 47.42510986328125,
-      "lng": 9.262721061706543
-    },
-    {
       "key": "102870",
       "category": "WK Pool Plus",
       "city": "",
@@ -869,20 +799,6 @@
       "canton": null,
       "lat": null,
       "lng": null
-    },
-    {
-      "key": "103314",
-      "category": "Brevet Basis Pool",
-      "city": "Oberuzwil",
-      "first_date": "2026-11-28",
-      "last_date": "2026-11-28",
-      "company": "SLRG Wil",
-      "participation_max": 18,
-      "registered": 18,
-      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=103314",
-      "canton": "SG",
-      "lat": 47.41975021362305,
-      "lng": 9.143709182739258
     },
     {
       "key": "103487",
@@ -927,20 +843,6 @@
       "lng": 7.562047481536865
     },
     {
-      "key": "104488",
-      "category": "Modul BLS-AED",
-      "city": "Neuchâtel",
-      "first_date": "2026-11-28",
-      "last_date": "2026-11-28",
-      "company": "Société Suisse de Sauvetage",
-      "participation_max": 36,
-      "registered": 32,
-      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104488",
-      "canton": "NE",
-      "lat": 47.020973205566406,
-      "lng": 6.9480791091918945
-    },
-    {
       "key": "104636",
       "category": "Jugendbrevet",
       "city": "Brugg AG",
@@ -981,34 +883,6 @@
       "canton": "AG",
       "lat": 47.41796112060547,
       "lng": 8.362970352172852
-    },
-    {
-      "key": "103492",
-      "category": "WK BLS-AED",
-      "city": "Le Sentier",
-      "first_date": "2026-11-29",
-      "last_date": "2026-11-29",
-      "company": "SSS Vallée de Joux",
-      "participation_max": 14,
-      "registered": 13,
-      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=103492",
-      "canton": "VD",
-      "lat": 46.60649871826172,
-      "lng": 6.231893062591553
-    },
-    {
-      "key": "103493",
-      "category": "WK Pool Pro",
-      "city": "Le Sentier",
-      "first_date": "2026-11-29",
-      "last_date": "2026-11-29",
-      "company": "SSS Vallée de Joux",
-      "participation_max": 12,
-      "registered": 12,
-      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=103493",
-      "canton": "VD",
-      "lat": 46.60649871826172,
-      "lng": 6.231893062591553
     },
     {
       "key": "103586",
@@ -1241,7 +1115,7 @@
       "first_date": "2026-12-02",
       "last_date": "2026-12-02",
       "company": "SLRG Thalwil-Langnau",
-      "participation_max": 12,
+      "participation_max": 15,
       "registered": 12,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104771",
       "canton": "BE",
@@ -9936,7 +9810,7 @@
       "last_date": "2027-08-29",
       "company": "SLRG Region Nordwest",
       "participation_max": 24,
-      "registered": 0,
+      "registered": 2,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104820",
       "canton": "FR",
       "lat": 46.80337142944336,
@@ -11903,5 +11777,5 @@
       "lng": null
     }
   ],
-  "geocoded_at": "2026-11-28T18:37:56+0000"
+  "geocoded_at": "2026-11-29T00:06:21+0000"
 }
