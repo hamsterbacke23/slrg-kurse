@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-12-04T22:48:57+0000",
-  "count": 951,
+  "scraped_at": "2026-12-05T03:54:40+0000",
+  "count": 952,
   "courses": [
     {
       "key": "103064",
@@ -631,20 +631,6 @@
       "canton": null,
       "lat": null,
       "lng": null
-    },
-    {
-      "key": "104265",
-      "category": "Brevet Basis Pool",
-      "city": "Fribourg",
-      "first_date": "2026-12-06",
-      "last_date": "2026-12-06",
-      "company": "SLRG Deutschfreiburg",
-      "participation_max": 15,
-      "registered": 5,
-      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104265",
-      "canton": "FR",
-      "lat": 46.80337142944336,
-      "lng": 7.161778926849365
     },
     {
       "key": "102583",
@@ -6667,6 +6653,20 @@
       "lng": 9.516542434692383
     },
     {
+      "key": "105279",
+      "category": "WK Pool Plus",
+      "city": "Allschwil",
+      "first_date": "2027-04-10",
+      "last_date": "2027-04-10",
+      "company": "SLRG Basel",
+      "participation_max": 16,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105279",
+      "canton": "BL",
+      "lat": 47.54563903808594,
+      "lng": 7.536828994750977
+    },
+    {
       "key": "103599",
       "category": "Brevet Plus Pool",
       "city": "Pfäffikon ZH",
@@ -7379,6 +7379,20 @@
       "canton": null,
       "lat": null,
       "lng": null
+    },
+    {
+      "key": "105280",
+      "category": "Modul BLS-AED",
+      "city": "Allschwil",
+      "first_date": "2027-04-22",
+      "last_date": "2027-04-22",
+      "company": "SLRG Basel",
+      "participation_max": 10,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105280",
+      "canton": "BL",
+      "lat": 47.54563903808594,
+      "lng": 7.536828994750977
     },
     {
       "key": "104443",
@@ -13317,5 +13331,5 @@
       "lng": null
     }
   ],
-  "geocoded_at": "2026-12-04T22:48:57+0000"
+  "geocoded_at": "2026-12-05T03:54:41+0000"
 }
