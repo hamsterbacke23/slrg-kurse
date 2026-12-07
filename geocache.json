@@ -403,6 +403,12 @@
     "lat": 47.079551696777344,
     "lng": 8.333163261413574
   },
+  "Echallens": {
+    "canton": "VD",
+    "label": "Echallens (VD)",
+    "lat": 46.637760162353516,
+    "lng": 6.635008811950684
+  },
   "Eglisau": {
     "canton": "ZH",
     "label": "Eglisau (ZH)",
