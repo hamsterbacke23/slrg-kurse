@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-12-07T00:44:02+0000",
-  "count": 949,
+  "scraped_at": "2026-12-07T09:07:29+0000",
+  "count": 947,
   "courses": [
     {
       "key": "103064",
@@ -220,7 +220,7 @@
       "last_date": "2026-12-08",
       "company": "Kantonsschule Wattwil",
       "participation_max": 50,
-      "registered": 32,
+      "registered": 34,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104845",
       "canton": "SG",
       "lat": 47.29384231567383,
@@ -710,7 +710,7 @@
       "last_date": "2026-12-11",
       "company": "SLRG Appenzell",
       "participation_max": 12,
-      "registered": 0,
+      "registered": 2,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105294",
       "canton": null,
       "lat": null,
@@ -871,20 +871,6 @@
       "lng": 8.362970352172852
     },
     {
-      "key": "102158",
-      "category": "Brevet Plus Pool",
-      "city": "St-Légier",
-      "first_date": "2026-12-13",
-      "last_date": "2026-12-13",
-      "company": "Swimsports",
-      "participation_max": 12,
-      "registered": 0,
-      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=102158",
-      "canton": "VD",
-      "lat": 46.47169876098633,
-      "lng": 6.87440824508667
-    },
-    {
       "key": "103675",
       "category": "Brevet Basis Pool",
       "city": "",
@@ -1023,20 +1009,6 @@
       "canton": "GR",
       "lat": 46.83235549926758,
       "lng": 9.516542434692383
-    },
-    {
-      "key": "103332",
-      "category": "WK BLS-AED",
-      "city": "Lausanne",
-      "first_date": "2026-12-16",
-      "last_date": "2026-12-16",
-      "company": "SSS Lausanne",
-      "participation_max": 20,
-      "registered": 13,
-      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=103332",
-      "canton": "VD",
-      "lat": 46.52865219116211,
-      "lng": 6.638521671295166
     },
     {
       "key": "104374",
@@ -1564,7 +1536,7 @@
       "last_date": "2027-01-15",
       "company": "SLRG Basel",
       "participation_max": 16,
-      "registered": 1,
+      "registered": 2,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104396",
       "canton": "BL",
       "lat": 47.483455657958984,
@@ -3118,7 +3090,7 @@
       "last_date": "2027-02-01",
       "company": "SLRG Basel",
       "participation_max": 16,
-      "registered": 5,
+      "registered": 6,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104398",
       "canton": "BL",
       "lat": 47.483455657958984,
@@ -3230,7 +3202,7 @@
       "last_date": "2027-01-27",
       "company": "SLRG Basel",
       "participation_max": 12,
-      "registered": 3,
+      "registered": 2,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104394",
       "canton": "BL",
       "lat": 47.483455657958984,
@@ -5036,7 +5008,7 @@
       "last_date": "2027-03-23",
       "company": "SLRG Appenzell",
       "participation_max": 12,
-      "registered": 6,
+      "registered": 7,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105078",
       "canton": "AI",
       "lat": 47.33292770385742,
@@ -7682,7 +7654,7 @@
       "last_date": "2027-05-01",
       "company": "SLRG Appenzell",
       "participation_max": 12,
-      "registered": 1,
+      "registered": 2,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105099",
       "canton": "AI",
       "lat": 47.33292770385742,
@@ -7710,7 +7682,7 @@
       "last_date": "2027-05-01",
       "company": "SLRG Appenzell",
       "participation_max": 13,
-      "registered": 1,
+      "registered": 2,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105101",
       "canton": "AI",
       "lat": 47.33292770385742,
@@ -10328,7 +10300,7 @@
       "last_date": "2027-08-22",
       "company": "SLRG Winterthur",
       "participation_max": 14,
-      "registered": 2,
+      "registered": 4,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104021",
       "canton": "ZH",
       "lat": 47.43281555175781,
@@ -13289,5 +13261,5 @@
       "lng": null
     }
   ],
-  "geocoded_at": "2026-12-07T00:44:03+0000"
+  "geocoded_at": "2026-12-07T09:07:29+0000"
 }
