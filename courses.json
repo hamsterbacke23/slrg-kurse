@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-12-07T23:25:07+0000",
-  "count": 966,
+  "scraped_at": "2026-12-08T08:44:15+0000",
+  "count": 965,
   "courses": [
     {
       "key": "103064",
@@ -197,20 +197,6 @@
       "canton": "LU",
       "lat": 47.178199768066406,
       "lng": 8.10302734375
-    },
-    {
-      "key": "104845",
-      "category": "Modul BLS-AED",
-      "city": "Wattwil",
-      "first_date": "2026-11-18",
-      "last_date": "2026-12-08",
-      "company": "Kantonsschule Wattwil",
-      "participation_max": 50,
-      "registered": 37,
-      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104845",
-      "canton": "SG",
-      "lat": 47.29384231567383,
-      "lng": 9.086000442504883
     },
     {
       "key": "102598",
@@ -430,7 +416,7 @@
       "last_date": "2026-12-08",
       "company": "SSS Genève",
       "participation_max": 8,
-      "registered": 3,
+      "registered": 4,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=103218",
       "canton": "GE",
       "lat": 46.16372299194336,
@@ -556,7 +542,7 @@
       "last_date": "2026-12-10",
       "company": "SSS Sion",
       "participation_max": 12,
-      "registered": 1,
+      "registered": 2,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105144",
       "canton": "VS",
       "lat": 46.21693801879883,
@@ -612,7 +598,7 @@
       "last_date": "2026-12-11",
       "company": "SSS Genève",
       "participation_max": 16,
-      "registered": 13,
+      "registered": 14,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104317",
       "canton": "GE",
       "lat": 46.204559326171875,
@@ -1339,7 +1325,7 @@
       "first_date": "2026-12-20",
       "last_date": "2026-12-20",
       "company": "SSS Meyrin",
-      "participation_max": 12,
+      "participation_max": 16,
       "registered": 12,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104869",
       "canton": "GE",
@@ -1956,7 +1942,7 @@
       "last_date": "2027-01-09",
       "company": "Société Suisse de Sauvetage",
       "participation_max": 16,
-      "registered": 4,
+      "registered": 5,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105222",
       "canton": "NE",
       "lat": 47.11421203613281,
@@ -1970,7 +1956,7 @@
       "last_date": "2027-01-10",
       "company": "SLRG Sektion Züri",
       "participation_max": 24,
-      "registered": 13,
+      "registered": 14,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104414",
       "canton": null,
       "lat": null,
@@ -2810,7 +2796,7 @@
       "last_date": "2027-01-23",
       "company": "SLRG Sektion Züri",
       "participation_max": 14,
-      "registered": 3,
+      "registered": 4,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104484",
       "canton": null,
       "lat": null,
@@ -5232,7 +5218,7 @@
       "last_date": "2027-03-13",
       "company": "SLRG Ermatingen",
       "participation_max": 12,
-      "registered": 4,
+      "registered": 5,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104581",
       "canton": "TG",
       "lat": 47.655548095703125,
@@ -13527,5 +13513,5 @@
       "lng": null
     }
   ],
-  "geocoded_at": "2026-12-07T23:25:07+0000"
+  "geocoded_at": "2026-12-08T08:44:15+0000"
 }
