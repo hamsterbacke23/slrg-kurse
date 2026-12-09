@@ -1094,6 +1094,12 @@
     "lat": 47.09866714477539,
     "lng": 9.064586639404297
   },
+  "Oberhofen": {
+    "canton": "BE",
+    "label": "Oberhofen am Thunersee (BE)",
+    "lat": 46.73054504394531,
+    "lng": 7.6761860847473145
+  },
   "Oberkirch LU": {
     "canton": "LU",
     "label": "Oberkirch (LU)",
@@ -1580,6 +1586,12 @@
     "label": "Uster (ZH)",
     "lat": 47.351829528808594,
     "lng": 8.7227144241333
+  },
+  "Vacallo": {
+    "canton": "TI",
+    "label": "Vacallo (TI)",
+    "lat": 45.84731674194336,
+    "lng": 9.038311004638672
   },
   "Vessy": {
     "canton": "GE",
