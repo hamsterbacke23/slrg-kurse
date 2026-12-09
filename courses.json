@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-08T20:58:00+0000",
+  "scraped_at": "2026-12-09T05:15:26+0000",
   "count": 964,
   "courses": [
     {
@@ -528,7 +528,7 @@
       "last_date": "2026-12-10",
       "company": "SSS Sion",
       "participation_max": 12,
-      "registered": 3,
+      "registered": 4,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105144",
       "canton": "VS",
       "lat": 46.21693801879883,
@@ -836,7 +836,7 @@
       "last_date": "2026-12-14",
       "company": "SSS Porrentruy",
       "participation_max": 12,
-      "registered": 4,
+      "registered": 5,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104980",
       "canton": null,
       "lat": null,
@@ -13499,5 +13499,5 @@
       "lng": null
     }
   ],
-  "geocoded_at": "2026-12-08T20:58:00+0000"
+  "geocoded_at": "2026-12-09T05:15:26+0000"
 }
