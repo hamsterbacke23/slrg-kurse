@@ -73,6 +73,12 @@
     "lat": 47.34419631958008,
     "lng": 8.807774543762207
   },
+  "BASEL": {
+    "canton": "BS",
+    "label": "Basel (BS)",
+    "lat": 47.5545539855957,
+    "lng": 7.590269565582275
+  },
   "Baden": {
     "canton": "AG",
     "label": "Baden (AG)",
