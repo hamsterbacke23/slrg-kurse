@@ -169,6 +169,12 @@
     "lat": 47.452247619628906,
     "lng": 8.926308631896973
   },
+  "Biel": {
+    "canton": "BE",
+    "label": "Biel/Bienne (BE)",
+    "lat": 47.14948654174805,
+    "lng": 7.269010066986084
+  },
   "Binningen": {
     "canton": "BL",
     "label": "Binningen (BL)",
