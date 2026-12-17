@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-12-17T01:09:18+0000",
-  "count": 1002,
+  "scraped_at": "2026-12-17T07:50:30+0000",
+  "count": 1003,
   "courses": [
     {
       "key": "103820",
@@ -155,20 +155,6 @@
       "canton": null,
       "lat": null,
       "lng": null
-    },
-    {
-      "key": "104351",
-      "category": "Jugendbrevet",
-      "city": "Grenchen",
-      "first_date": "2026-11-25",
-      "last_date": "2026-12-09",
-      "company": "SLRG Grenchen",
-      "participation_max": 12,
-      "registered": 4,
-      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104351",
-      "canton": "SO",
-      "lat": 47.19990921020508,
-      "lng": 7.3800787925720215
     },
     {
       "key": "104978",
@@ -1634,7 +1620,7 @@
       "last_date": "2027-01-12",
       "company": "SLRG Männedorf",
       "participation_max": 12,
-      "registered": 10,
+      "registered": 12,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105064",
       "canton": "ZH",
       "lat": 47.3041877746582,
@@ -2355,6 +2341,20 @@
       "lng": 7.926656246185303
     },
     {
+      "key": "105347",
+      "category": "Brevet Basis Pool",
+      "city": "Coppet",
+      "first_date": "2027-01-23",
+      "last_date": "2027-01-23",
+      "company": "SSS Genève",
+      "participation_max": 16,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105347",
+      "canton": "VD",
+      "lat": 46.3162727355957,
+      "lng": 6.202526569366455
+    },
+    {
       "key": "103972",
       "category": "Brevet Basis Pool",
       "city": "Opfikon",
@@ -2437,6 +2437,20 @@
       "canton": "BE",
       "lat": 47.056617736816406,
       "lng": 7.617252826690674
+    },
+    {
+      "key": "105348",
+      "category": "Brevet Plus Pool",
+      "city": "Coppet",
+      "first_date": "2027-01-24",
+      "last_date": "2027-01-24",
+      "company": "SSS Genève",
+      "participation_max": 16,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105348",
+      "canton": "VD",
+      "lat": 46.3162727355957,
+      "lng": 6.202526569366455
     },
     {
       "key": "105359",
@@ -2586,7 +2600,7 @@
       "last_date": "2027-01-29",
       "company": "SLRG Zug",
       "participation_max": 11,
-      "registered": 11,
+      "registered": 10,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=103499",
       "canton": "ZG",
       "lat": 47.151554107666016,
@@ -4812,7 +4826,7 @@
       "last_date": "2027-03-13",
       "company": "SLRG Emmental",
       "participation_max": 6,
-      "registered": 1,
+      "registered": 2,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104456",
       "canton": "BE",
       "lat": 46.954750061035156,
@@ -14031,5 +14045,5 @@
       "lng": null
     }
   ],
-  "geocoded_at": "2026-12-17T01:09:18+0000"
+  "geocoded_at": "2026-12-17T07:50:30+0000"
 }
