@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-12-16T19:11:13+0000",
-  "count": 1005,
+  "scraped_at": "2026-12-17T01:09:18+0000",
+  "count": 1002,
   "courses": [
     {
       "key": "103820",
@@ -626,7 +626,7 @@
       "last_date": "2026-12-19",
       "company": "Société Internationale de Sauvetage du Léman",
       "participation_max": 12,
-      "registered": 11,
+      "registered": 9,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104599",
       "canton": "VD",
       "lat": 46.52865219116211,
@@ -640,7 +640,7 @@
       "last_date": "2026-12-20",
       "company": "SLRG Mittelrheintal",
       "participation_max": 16,
-      "registered": 6,
+      "registered": 7,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104778",
       "canton": "SG",
       "lat": 47.396480560302734,
@@ -1179,34 +1179,6 @@
       "lng": 8.781831741333008
     },
     {
-      "key": "103641",
-      "category": "WK BLS-AED",
-      "city": "",
-      "first_date": "2027-01-09",
-      "last_date": "2027-01-09",
-      "company": "SSS Romont",
-      "participation_max": 12,
-      "registered": 12,
-      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=103641",
-      "canton": null,
-      "lat": null,
-      "lng": null
-    },
-    {
-      "key": "103643",
-      "category": "WK Pool Basis",
-      "city": "",
-      "first_date": "2027-01-09",
-      "last_date": "2027-01-09",
-      "company": "SSS Romont",
-      "participation_max": 4,
-      "registered": 1,
-      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=103643",
-      "canton": null,
-      "lat": null,
-      "lng": null
-    },
-    {
       "key": "103644",
       "category": "WK Pool Plus",
       "city": "",
@@ -1216,20 +1188,6 @@
       "participation_max": 12,
       "registered": 7,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=103644",
-      "canton": null,
-      "lat": null,
-      "lng": null
-    },
-    {
-      "key": "103645",
-      "category": "WK Pool Pro",
-      "city": "",
-      "first_date": "2027-01-09",
-      "last_date": "2027-01-09",
-      "company": "SSS Romont",
-      "participation_max": 7,
-      "registered": 7,
-      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=103645",
       "canton": null,
       "lat": null,
       "lng": null
@@ -3244,7 +3202,7 @@
       "last_date": "2027-02-11",
       "company": "SLRG Höngg",
       "participation_max": 12,
-      "registered": 4,
+      "registered": 5,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=103693",
       "canton": "ZH",
       "lat": 47.37721252441406,
@@ -4252,7 +4210,7 @@
       "last_date": "2027-02-27",
       "company": "SLRG Thun-Oberland",
       "participation_max": 12,
-      "registered": 0,
+      "registered": 1,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105342",
       "canton": "BE",
       "lat": 46.695247650146484,
@@ -8158,7 +8116,7 @@
       "last_date": "2027-05-20",
       "company": "SLRG Höngg",
       "participation_max": 12,
-      "registered": 2,
+      "registered": 3,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=103731",
       "canton": "ZH",
       "lat": 47.37721252441406,
@@ -8858,7 +8816,7 @@
       "last_date": "2027-06-06",
       "company": "SLRG Pfäffikon",
       "participation_max": 12,
-      "registered": 2,
+      "registered": 3,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=103600",
       "canton": "ZH",
       "lat": 47.37028121948242,
@@ -14073,5 +14031,5 @@
       "lng": null
     }
   ],
-  "geocoded_at": "2026-12-16T19:11:13+0000"
+  "geocoded_at": "2026-12-17T01:09:18+0000"
 }
