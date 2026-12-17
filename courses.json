@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-12-17T19:25:42+0000",
-  "count": 1005,
+  "scraped_at": "2026-12-17T23:11:30+0000",
+  "count": 1004,
   "courses": [
     {
       "key": "103820",
@@ -15,20 +15,6 @@
       "canton": "FR",
       "lat": 46.96506118774414,
       "lng": 7.117027282714844
-    },
-    {
-      "key": "103805",
-      "category": "Jugendbrevet",
-      "city": "Lützelflüh-Goldbach",
-      "first_date": "2026-10-14",
-      "last_date": "2026-12-16",
-      "company": "SLRG Emmental",
-      "participation_max": 20,
-      "registered": 13,
-      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=103805",
-      "canton": "BE",
-      "lat": 47.005455017089844,
-      "lng": 7.6857829093933105
     },
     {
       "key": "102211",
@@ -626,7 +612,7 @@
       "last_date": "2026-12-20",
       "company": "SLRG Mittelrheintal",
       "participation_max": 16,
-      "registered": 7,
+      "registered": 8,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104778",
       "canton": "SG",
       "lat": 47.396480560302734,
@@ -1340,7 +1326,7 @@
       "last_date": "2027-01-10",
       "company": "SLRG Sektion Züri",
       "participation_max": 24,
-      "registered": 17,
+      "registered": 18,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104414",
       "canton": null,
       "lat": null,
@@ -1998,7 +1984,7 @@
       "last_date": "2027-01-22",
       "company": "SLRG Zug",
       "participation_max": 12,
-      "registered": 11,
+      "registered": 12,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104255",
       "canton": null,
       "lat": null,
@@ -2992,7 +2978,7 @@
       "last_date": "2027-02-25",
       "company": "SLRG Sektion Bern",
       "participation_max": 16,
-      "registered": 5,
+      "registered": 8,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104904",
       "canton": "BE",
       "lat": 46.954559326171875,
@@ -7108,7 +7094,7 @@
       "last_date": "2027-04-24",
       "company": "SSS Section de Boudry",
       "participation_max": 14,
-      "registered": 14,
+      "registered": 13,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=101673",
       "canton": "NE",
       "lat": 47.020973205566406,
@@ -8256,7 +8242,7 @@
       "last_date": "2027-05-22",
       "company": "SSS Section de Boudry",
       "participation_max": 14,
-      "registered": 4,
+      "registered": 6,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105276",
       "canton": null,
       "lat": null,
@@ -14073,5 +14059,5 @@
       "lng": null
     }
   ],
-  "geocoded_at": "2026-12-17T19:25:42+0000"
+  "geocoded_at": "2026-12-17T23:11:30+0000"
 }
