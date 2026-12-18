@@ -277,6 +277,12 @@
     "lat": 47.21522903442383,
     "lng": 7.747023105621338
   },
+  "Carouge GE": {
+    "canton": "GE",
+    "label": "Carouge (GE)",
+    "lat": 46.17959213256836,
+    "lng": 6.14238977432251
+  },
   "Caslano": {
     "canton": "TI",
     "label": "Caslano (TI)",
@@ -408,6 +414,12 @@
     "label": "Dornach (SO)",
     "lat": 47.476070404052734,
     "lng": 7.625246524810791
+  },
+  "Dällikon": {
+    "canton": "ZH",
+    "label": "Dällikon (ZH)",
+    "lat": 47.43867111206055,
+    "lng": 8.432185173034668
   },
   "Ebikon": {
     "canton": "LU",
@@ -1628,6 +1640,12 @@
     "label": "Villeneuve (VD)",
     "lat": 46.4063606262207,
     "lng": 6.953111171722412
+  },
+  "Vinelz": {
+    "canton": "BE",
+    "label": "Vinelz (BE)",
+    "lat": 47.03245162963867,
+    "lng": 7.119728088378906
   },
   "Visp": {
     "canton": "VS",

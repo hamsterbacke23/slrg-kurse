@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-12-18T02:51:15+0000",
-  "count": 1004,
+  "scraped_at": "2026-12-18T08:56:17+0000",
+  "count": 1059,
   "courses": [
     {
       "key": "103820",
@@ -122,7 +122,7 @@
       "last_date": "2026-12-20",
       "company": "Kantonsschule Wattwil",
       "participation_max": 50,
-      "registered": 38,
+      "registered": 39,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104845",
       "canton": "SG",
       "lat": 47.29384231567383,
@@ -241,6 +241,20 @@
       "lng": null
     },
     {
+      "key": "105459",
+      "category": "Brevet Basis Pool",
+      "city": "",
+      "first_date": "2026-12-07",
+      "last_date": "2026-12-18",
+      "company": "SLRG Ostermundigen-Stettlen",
+      "participation_max": 16,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105459",
+      "canton": null,
+      "lat": null,
+      "lng": null
+    },
+    {
       "key": "105294",
       "category": "WK Pool Plus",
       "city": "",
@@ -309,6 +323,34 @@
       "canton": "ZH",
       "lat": 47.49905014038086,
       "lng": 8.720227241516113
+    },
+    {
+      "key": "105521",
+      "category": "WK Pool Plus",
+      "city": "Dällikon",
+      "first_date": "2026-12-18",
+      "last_date": "2026-12-18",
+      "company": "SLRG Kloten",
+      "participation_max": 5,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105521",
+      "canton": "ZH",
+      "lat": 47.43867111206055,
+      "lng": 8.432185173034668
+    },
+    {
+      "key": "105531",
+      "category": "WK BLS-AED",
+      "city": "Nyon",
+      "first_date": "2026-12-18",
+      "last_date": "2027-01-18",
+      "company": "SSS Genève",
+      "participation_max": 8,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105531",
+      "canton": "VD",
+      "lat": 46.38344955444336,
+      "lng": 6.232627868652344
     },
     {
       "key": "99410",
@@ -689,6 +731,20 @@
       "lng": null
     },
     {
+      "key": "105450",
+      "category": "WK BLS-AED",
+      "city": "",
+      "first_date": "2026-12-19",
+      "last_date": "2026-12-19",
+      "company": "SSS Flippers Team",
+      "participation_max": 3,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105450",
+      "canton": null,
+      "lat": null,
+      "lng": null
+    },
+    {
       "key": "104869",
       "category": "Brevet Basis Pool",
       "city": "Meyrin",
@@ -712,6 +768,20 @@
       "participation_max": 3,
       "registered": 0,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105410",
+      "canton": null,
+      "lat": null,
+      "lng": null
+    },
+    {
+      "key": "105451",
+      "category": "WK Fluss",
+      "city": "",
+      "first_date": "2026-12-20",
+      "last_date": "2026-12-20",
+      "company": "SSS Flippers Team",
+      "participation_max": 3,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105451",
       "canton": null,
       "lat": null,
       "lng": null
@@ -836,7 +906,7 @@
       "last_date": "2027-01-04",
       "company": "SLRG Hinwil",
       "participation_max": 10,
-      "registered": 7,
+      "registered": 8,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104725",
       "canton": "ZH",
       "lat": 47.25824737548828,
@@ -1037,6 +1107,34 @@
       "canton": "VS",
       "lat": 46.21693801879883,
       "lng": 7.342846393585205
+    },
+    {
+      "key": "105427",
+      "category": "Brevet Basis Pool",
+      "city": "Carouge GE",
+      "first_date": "2027-01-07",
+      "last_date": "2027-01-07",
+      "company": "Swimsports",
+      "participation_max": 12,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105427",
+      "canton": "GE",
+      "lat": 46.17959213256836,
+      "lng": 6.14238977432251
+    },
+    {
+      "key": "105428",
+      "category": "WK Pool Plus",
+      "city": "Carouge GE",
+      "first_date": "2027-01-07",
+      "last_date": "2027-01-07",
+      "company": "Swimsports",
+      "participation_max": 12,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105428",
+      "canton": "GE",
+      "lat": 46.17959213256836,
+      "lng": 6.14238977432251
     },
     {
       "key": "103595",
@@ -1284,7 +1382,7 @@
       "last_date": "2027-01-09",
       "company": "SLRG Freiamt-Reusstal",
       "participation_max": 24,
-      "registered": 2,
+      "registered": 3,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104709",
       "canton": "AG",
       "lat": 47.346309661865234,
@@ -1592,7 +1690,7 @@
       "last_date": "2027-01-12",
       "company": "SSS Genève",
       "participation_max": 9,
-      "registered": 8,
+      "registered": 9,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104511",
       "canton": "NE",
       "lat": 47.0006217956543,
@@ -1667,6 +1765,34 @@
       "canton": "TI",
       "lat": 46.21047592163086,
       "lng": 8.988633155822754
+    },
+    {
+      "key": "105460",
+      "category": "Modul BLS-AED",
+      "city": "",
+      "first_date": "2027-01-13",
+      "last_date": "2027-01-20",
+      "company": "SSS Estavayer-le-Lac",
+      "participation_max": 22,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105460",
+      "canton": null,
+      "lat": null,
+      "lng": null
+    },
+    {
+      "key": "105496",
+      "category": "Brevet Basis Pool",
+      "city": "Paradiso",
+      "first_date": "2027-01-13",
+      "last_date": "2027-01-20",
+      "company": "SSS Paradiso",
+      "participation_max": 8,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105496",
+      "canton": "TI",
+      "lat": 45.98849105834961,
+      "lng": 8.953682899475098
     },
     {
       "key": "104248",
@@ -1851,6 +1977,20 @@
       "lng": null
     },
     {
+      "key": "105498",
+      "category": "WK BLS-AED",
+      "city": "Paradiso",
+      "first_date": "2027-01-16",
+      "last_date": "2027-01-16",
+      "company": "SSS Paradiso",
+      "participation_max": 10,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105498",
+      "canton": "TI",
+      "lat": 45.98849105834961,
+      "lng": 8.953682899475098
+    },
+    {
       "key": "104323",
       "category": "Brevet Basis Pool",
       "city": "Langnau im Emmental",
@@ -1891,6 +2031,48 @@
       "canton": null,
       "lat": null,
       "lng": null
+    },
+    {
+      "key": "105478",
+      "category": "WK BLS-AED",
+      "city": "Porrentruy",
+      "first_date": "2027-01-17",
+      "last_date": "2027-01-17",
+      "company": "SSS Porrentruy",
+      "participation_max": 16,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105478",
+      "canton": "JU",
+      "lat": 47.42101287841797,
+      "lng": 7.06839656829834
+    },
+    {
+      "key": "105481",
+      "category": "WK Pool Plus",
+      "city": "Porrentruy",
+      "first_date": "2027-01-17",
+      "last_date": "2027-01-17",
+      "company": "SSS Porrentruy",
+      "participation_max": 16,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105481",
+      "canton": "JU",
+      "lat": 47.42101287841797,
+      "lng": 7.06839656829834
+    },
+    {
+      "key": "105484",
+      "category": "WK Pool Pro",
+      "city": "Porrentruy",
+      "first_date": "2027-01-17",
+      "last_date": "2027-01-17",
+      "company": "SSS Porrentruy",
+      "participation_max": 16,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105484",
+      "canton": "JU",
+      "lat": 47.42101287841797,
+      "lng": 7.06839656829834
     },
     {
       "key": "104500",
@@ -1984,7 +2166,7 @@
       "last_date": "2027-01-22",
       "company": "SLRG Zug",
       "participation_max": 12,
-      "registered": 12,
+      "registered": 11,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104255",
       "canton": null,
       "lat": null,
@@ -2138,7 +2320,7 @@
       "last_date": "2027-01-29",
       "company": "SLRG Appenzell",
       "participation_max": 14,
-      "registered": 1,
+      "registered": 2,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105336",
       "canton": null,
       "lat": null,
@@ -2341,6 +2523,20 @@
       "lng": 6.202526569366455
     },
     {
+      "key": "105465",
+      "category": "Modul BLS-AED",
+      "city": "Porrentruy",
+      "first_date": "2027-01-23",
+      "last_date": "2027-01-23",
+      "company": "SSS Porrentruy",
+      "participation_max": 12,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105465",
+      "canton": "JU",
+      "lat": 47.42101287841797,
+      "lng": 7.06839656829834
+    },
+    {
       "key": "103972",
       "category": "Brevet Basis Pool",
       "city": "Opfikon",
@@ -2451,6 +2647,20 @@
       "canton": "BE",
       "lat": 46.954750061035156,
       "lng": 7.804457187652588
+    },
+    {
+      "key": "105468",
+      "category": "Brevet Basis Pool",
+      "city": "Porrentruy",
+      "first_date": "2027-01-24",
+      "last_date": "2027-01-24",
+      "company": "SSS Porrentruy",
+      "participation_max": 18,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105468",
+      "canton": "JU",
+      "lat": 47.42101287841797,
+      "lng": 7.06839656829834
     },
     {
       "key": "103596",
@@ -2621,6 +2831,34 @@
       "lng": 8.046090126037598
     },
     {
+      "key": "105526",
+      "category": "Modul BLS-AED",
+      "city": "Dietlikon",
+      "first_date": "2027-01-26",
+      "last_date": "2027-01-26",
+      "company": "SLRG Kloten",
+      "participation_max": 16,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105526",
+      "canton": "ZH",
+      "lat": 47.42268371582031,
+      "lng": 8.613987922668457
+    },
+    {
+      "key": "105527",
+      "category": "Modul BLS-AED",
+      "city": "Dietlikon",
+      "first_date": "2027-01-26",
+      "last_date": "2027-02-16",
+      "company": "SLRG Kloten",
+      "participation_max": 16,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105527",
+      "canton": "ZH",
+      "lat": 47.42268371582031,
+      "lng": 8.613987922668457
+    },
+    {
       "key": "104394",
       "category": "Modul BLS-AED",
       "city": "Liestal",
@@ -2633,6 +2871,34 @@
       "canton": "BL",
       "lat": 47.483455657958984,
       "lng": 7.7250237464904785
+    },
+    {
+      "key": "105463",
+      "category": "Brevet Plus Pool",
+      "city": "",
+      "first_date": "2027-01-27",
+      "last_date": "2027-03-10",
+      "company": "SSS Estavayer-le-Lac",
+      "participation_max": 8,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105463",
+      "canton": null,
+      "lat": null,
+      "lng": null
+    },
+    {
+      "key": "105497",
+      "category": "Brevet Plus Pool",
+      "city": "Paradiso",
+      "first_date": "2027-01-27",
+      "last_date": "2027-02-03",
+      "company": "SSS Paradiso",
+      "participation_max": 8,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105497",
+      "canton": "TI",
+      "lat": 45.98849105834961,
+      "lng": 8.953682899475098
     },
     {
       "key": "104014",
@@ -2712,7 +2978,7 @@
       "last_date": "2027-01-29",
       "company": "SSS Genève",
       "participation_max": 16,
-      "registered": 2,
+      "registered": 3,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104318",
       "canton": "GE",
       "lat": 46.204559326171875,
@@ -2726,7 +2992,7 @@
       "last_date": "2027-03-05",
       "company": "SLRG Appenzell",
       "participation_max": 14,
-      "registered": 1,
+      "registered": 2,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105337",
       "canton": null,
       "lat": null,
@@ -2899,6 +3165,34 @@
       "canton": "BE",
       "lat": 46.73054504394531,
       "lng": 7.6761860847473145
+    },
+    {
+      "key": "105471",
+      "category": "Brevet Plus Pool",
+      "city": "Porrentruy",
+      "first_date": "2027-01-31",
+      "last_date": "2027-01-31",
+      "company": "SSS Porrentruy",
+      "participation_max": 18,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105471",
+      "canton": "JU",
+      "lat": 47.42101287841797,
+      "lng": 7.06839656829834
+    },
+    {
+      "key": "105523",
+      "category": "Brevet Basis Pool",
+      "city": "Dietlikon",
+      "first_date": "2027-01-31",
+      "last_date": "2027-01-31",
+      "company": "SLRG Kloten",
+      "participation_max": 18,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105523",
+      "canton": "ZH",
+      "lat": 47.42268371582031,
+      "lng": 8.613987922668457
     },
     {
       "key": "104580",
@@ -3111,6 +3405,20 @@
       "lng": 6.231893062591553
     },
     {
+      "key": "105474",
+      "category": "Brevet Pro Pool",
+      "city": "Porrentruy",
+      "first_date": "2027-02-06",
+      "last_date": "2027-02-07",
+      "company": "SSS Porrentruy",
+      "participation_max": 12,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105474",
+      "canton": "JU",
+      "lat": 47.42101287841797,
+      "lng": 7.06839656829834
+    },
+    {
       "key": "104544",
       "category": "Brevet Plus Pool",
       "city": "",
@@ -3179,6 +3487,34 @@
       "canton": "VD",
       "lat": 46.60649871826172,
       "lng": 6.231893062591553
+    },
+    {
+      "key": "105434",
+      "category": "Modul BLS-AED",
+      "city": "Vinelz",
+      "first_date": "2027-02-10",
+      "last_date": "2027-02-10",
+      "company": "SLRG Büren a. A.",
+      "participation_max": 8,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105434",
+      "canton": "BE",
+      "lat": 47.03245162963867,
+      "lng": 7.119728088378906
+    },
+    {
+      "key": "105461",
+      "category": "Modul BLS-AED",
+      "city": "Vinelz",
+      "first_date": "2027-02-10",
+      "last_date": "2027-02-10",
+      "company": "SLRG Büren a. A.",
+      "participation_max": 8,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105461",
+      "canton": "BE",
+      "lat": 47.03245162963867,
+      "lng": 7.119728088378906
     },
     {
       "key": "103689",
@@ -3489,6 +3825,20 @@
       "lng": null
     },
     {
+      "key": "105503",
+      "category": "Brevet Basis Pool",
+      "city": "Dietlikon",
+      "first_date": "2027-02-15",
+      "last_date": "2027-02-15",
+      "company": "Schweizerischer Badmeisterverband SBV",
+      "participation_max": 12,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105503",
+      "canton": "ZH",
+      "lat": 47.42268371582031,
+      "lng": 8.613987922668457
+    },
+    {
       "key": "104441",
       "category": "Modul BLS-AED",
       "city": "",
@@ -3585,6 +3935,20 @@
       "canton": "ZH",
       "lat": 47.49905014038086,
       "lng": 8.720227241516113
+    },
+    {
+      "key": "105504",
+      "category": "Brevet Basis Pool",
+      "city": "Dietlikon",
+      "first_date": "2027-02-17",
+      "last_date": "2027-02-17",
+      "company": "Schweizerischer Badmeisterverband SBV",
+      "participation_max": 12,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105504",
+      "canton": "ZH",
+      "lat": 47.42268371582031,
+      "lng": 8.613987922668457
     },
     {
       "key": "104009",
@@ -3692,7 +4056,7 @@
       "last_date": "2027-02-19",
       "company": "SLRG Appenzell",
       "participation_max": 14,
-      "registered": 1,
+      "registered": 2,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105338",
       "canton": null,
       "lat": null,
@@ -3881,6 +4245,62 @@
       "lng": 8.273947715759277
     },
     {
+      "key": "105488",
+      "category": "WK BLS-AED",
+      "city": "Porrentruy",
+      "first_date": "2027-02-21",
+      "last_date": "2027-02-21",
+      "company": "SSS Porrentruy",
+      "participation_max": 16,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105488",
+      "canton": "JU",
+      "lat": 47.42101287841797,
+      "lng": 7.06839656829834
+    },
+    {
+      "key": "105489",
+      "category": "WK Pool Plus",
+      "city": "Porrentruy",
+      "first_date": "2027-02-21",
+      "last_date": "2027-02-21",
+      "company": "SSS Porrentruy",
+      "participation_max": 16,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105489",
+      "canton": "JU",
+      "lat": 47.42101287841797,
+      "lng": 7.06839656829834
+    },
+    {
+      "key": "105490",
+      "category": "WK Pool Pro",
+      "city": "Porrentruy",
+      "first_date": "2027-02-21",
+      "last_date": "2027-02-21",
+      "company": "SSS Porrentruy",
+      "participation_max": 16,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105490",
+      "canton": "JU",
+      "lat": 47.42101287841797,
+      "lng": 7.06839656829834
+    },
+    {
+      "key": "105524",
+      "category": "Brevet Basis Pool",
+      "city": "Dietlikon",
+      "first_date": "2027-02-21",
+      "last_date": "2027-02-21",
+      "company": "SLRG Kloten",
+      "participation_max": 18,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105524",
+      "canton": "ZH",
+      "lat": 47.42268371582031,
+      "lng": 8.613987922668457
+    },
+    {
       "key": "104501",
       "category": "Brevet Pro Pool",
       "city": "Romont FR",
@@ -3979,6 +4399,20 @@
       "lng": 6.9480791091918945
     },
     {
+      "key": "105505",
+      "category": "Brevet Basis Pool",
+      "city": "Dietlikon",
+      "first_date": "2027-02-22",
+      "last_date": "2027-02-22",
+      "company": "Schweizerischer Badmeisterverband SBV",
+      "participation_max": 12,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105505",
+      "canton": "ZH",
+      "lat": 47.42268371582031,
+      "lng": 8.613987922668457
+    },
+    {
       "key": "102702",
       "category": "Brevet Pro Pool",
       "city": "Les Acacias",
@@ -4056,7 +4490,7 @@
       "last_date": "2027-02-25",
       "company": "SLRG Basel",
       "participation_max": 10,
-      "registered": 1,
+      "registered": 2,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105090",
       "canton": "BL",
       "lat": 47.54563903808594,
@@ -4217,6 +4651,20 @@
       "lng": 7.84113883972168
     },
     {
+      "key": "105466",
+      "category": "Modul BLS-AED",
+      "city": "Porrentruy",
+      "first_date": "2027-02-27",
+      "last_date": "2027-02-27",
+      "company": "SSS Porrentruy",
+      "participation_max": 12,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105466",
+      "canton": "JU",
+      "lat": 47.42101287841797,
+      "lng": 7.06839656829834
+    },
+    {
       "key": "104621",
       "category": "Brevet Plus Pool",
       "city": "St-Légier",
@@ -4243,6 +4691,20 @@
       "canton": "SG",
       "lat": 47.22806167602539,
       "lng": 8.824080467224121
+    },
+    {
+      "key": "105469",
+      "category": "Brevet Basis Pool",
+      "city": "Porrentruy",
+      "first_date": "2027-02-28",
+      "last_date": "2027-02-28",
+      "company": "SSS Porrentruy",
+      "participation_max": 18,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105469",
+      "canton": "JU",
+      "lat": 47.42101287841797,
+      "lng": 7.06839656829834
     },
     {
       "key": "105239",
@@ -4651,6 +5113,48 @@
       "lng": 8.824080467224121
     },
     {
+      "key": "105479",
+      "category": "WK BLS-AED",
+      "city": "Porrentruy",
+      "first_date": "2027-03-07",
+      "last_date": "2027-03-07",
+      "company": "SSS Porrentruy",
+      "participation_max": 16,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105479",
+      "canton": "JU",
+      "lat": 47.42101287841797,
+      "lng": 7.06839656829834
+    },
+    {
+      "key": "105482",
+      "category": "WK Pool Plus",
+      "city": "Porrentruy",
+      "first_date": "2027-03-07",
+      "last_date": "2027-03-07",
+      "company": "SSS Porrentruy",
+      "participation_max": 16,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105482",
+      "canton": "JU",
+      "lat": 47.42101287841797,
+      "lng": 7.06839656829834
+    },
+    {
+      "key": "105485",
+      "category": "WK Pool Pro",
+      "city": "Porrentruy",
+      "first_date": "2027-03-07",
+      "last_date": "2027-03-07",
+      "company": "SSS Porrentruy",
+      "participation_max": 16,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105485",
+      "canton": "JU",
+      "lat": 47.42101287841797,
+      "lng": 7.06839656829834
+    },
+    {
       "key": "104921",
       "category": "Brevet Basis Pool",
       "city": "",
@@ -5015,6 +5519,34 @@
       "lng": 8.643309593200684
     },
     {
+      "key": "105472",
+      "category": "Brevet Plus Pool",
+      "city": "Porrentruy",
+      "first_date": "2027-03-14",
+      "last_date": "2027-03-14",
+      "company": "SSS Porrentruy",
+      "participation_max": 18,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105472",
+      "canton": "JU",
+      "lat": 47.42101287841797,
+      "lng": 7.06839656829834
+    },
+    {
+      "key": "105506",
+      "category": "Brevet Basis Pool",
+      "city": "Dietlikon",
+      "first_date": "2027-03-14",
+      "last_date": "2027-03-14",
+      "company": "Schweizerischer Badmeisterverband SBV",
+      "participation_max": 12,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105506",
+      "canton": "ZH",
+      "lat": 47.42268371582031,
+      "lng": 8.613987922668457
+    },
+    {
       "key": "104743",
       "category": "WK Pool Plus",
       "city": "Oberwil BL",
@@ -5097,6 +5629,20 @@
       "canton": "BE",
       "lat": 46.954559326171875,
       "lng": 7.420684814453125
+    },
+    {
+      "key": "105528",
+      "category": "Modul BLS-AED",
+      "city": "Dietlikon",
+      "first_date": "2027-03-16",
+      "last_date": "2027-03-16",
+      "company": "SLRG Kloten",
+      "participation_max": 16,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105528",
+      "canton": "ZH",
+      "lat": 47.42268371582031,
+      "lng": 8.613987922668457
     },
     {
       "key": "103759",
@@ -5407,6 +5953,20 @@
       "lng": 8.273947715759277
     },
     {
+      "key": "105475",
+      "category": "Brevet Pro Pool",
+      "city": "Porrentruy",
+      "first_date": "2027-03-20",
+      "last_date": "2027-03-21",
+      "company": "SSS Porrentruy",
+      "participation_max": 12,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105475",
+      "canton": "JU",
+      "lat": 47.42101287841797,
+      "lng": 7.06839656829834
+    },
+    {
       "key": "104424",
       "category": "Brevet Basis Pool",
       "city": "",
@@ -5491,6 +6051,20 @@
       "lng": 6.635008811950684
     },
     {
+      "key": "105522",
+      "category": "Brevet Basis Pool",
+      "city": "Dietlikon",
+      "first_date": "2027-03-21",
+      "last_date": "2027-03-21",
+      "company": "SLRG Kloten",
+      "participation_max": 18,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105522",
+      "canton": "ZH",
+      "lat": 47.42268371582031,
+      "lng": 8.613987922668457
+    },
+    {
       "key": "104798",
       "category": "WK Pool Plus",
       "city": "Lausanne",
@@ -5512,7 +6086,7 @@
       "last_date": "2027-03-22",
       "company": "SLRG St. Gallen",
       "participation_max": 16,
-      "registered": 2,
+      "registered": 3,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105240",
       "canton": "SG",
       "lat": 47.42510986328125,
@@ -5825,6 +6399,20 @@
       "canton": "ZH",
       "lat": 47.37028121948242,
       "lng": 8.781831741333008
+    },
+    {
+      "key": "105157",
+      "category": "Jugendbrevet",
+      "city": "Steg VS",
+      "first_date": "2027-04-03",
+      "last_date": "2027-04-24",
+      "company": "SLRG Oberwallis",
+      "participation_max": 12,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105157",
+      "canton": "VS",
+      "lat": 46.31085968017578,
+      "lng": 7.751997470855713
     },
     {
       "key": "104434",
@@ -6287,6 +6875,48 @@
       "canton": "BL",
       "lat": 47.54563903808594,
       "lng": 7.536828994750977
+    },
+    {
+      "key": "105499",
+      "category": "WK Pool Basis",
+      "city": "Bern",
+      "first_date": "2027-04-10",
+      "last_date": "2027-04-10",
+      "company": "SLRG Sektion Bern",
+      "participation_max": 4,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105499",
+      "canton": "BE",
+      "lat": 46.954559326171875,
+      "lng": 7.420684814453125
+    },
+    {
+      "key": "105500",
+      "category": "WK Pool Plus",
+      "city": "Bern",
+      "first_date": "2027-04-10",
+      "last_date": "2027-04-10",
+      "company": "SLRG Sektion Bern",
+      "participation_max": 8,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105500",
+      "canton": "BE",
+      "lat": 46.954559326171875,
+      "lng": 7.420684814453125
+    },
+    {
+      "key": "105501",
+      "category": "WK Pool Pro",
+      "city": "Bern",
+      "first_date": "2027-04-10",
+      "last_date": "2027-04-10",
+      "company": "SLRG Sektion Bern",
+      "participation_max": 4,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105501",
+      "canton": "BE",
+      "lat": 46.954559326171875,
+      "lng": 7.420684814453125
     },
     {
       "key": "103599",
@@ -6891,6 +7521,20 @@
       "lng": 8.362970352172852
     },
     {
+      "key": "105467",
+      "category": "Modul BLS-AED",
+      "city": "Porrentruy",
+      "first_date": "2027-04-17",
+      "last_date": "2027-04-17",
+      "company": "SSS Porrentruy",
+      "participation_max": 12,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105467",
+      "canton": "JU",
+      "lat": 47.42101287841797,
+      "lng": 7.06839656829834
+    },
+    {
       "key": "104622",
       "category": "Brevet Plus Pool",
       "city": "St-Légier",
@@ -6903,6 +7547,34 @@
       "canton": "VD",
       "lat": 46.47169876098633,
       "lng": 6.87440824508667
+    },
+    {
+      "key": "105470",
+      "category": "Brevet Basis Pool",
+      "city": "Porrentruy",
+      "first_date": "2027-04-18",
+      "last_date": "2027-04-18",
+      "company": "SSS Porrentruy",
+      "participation_max": 18,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105470",
+      "canton": "JU",
+      "lat": 47.42101287841797,
+      "lng": 7.06839656829834
+    },
+    {
+      "key": "105507",
+      "category": "Brevet Basis Pool",
+      "city": "Dietlikon",
+      "first_date": "2027-04-18",
+      "last_date": "2027-04-18",
+      "company": "Schweizerischer Badmeisterverband SBV",
+      "participation_max": 12,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105507",
+      "canton": "ZH",
+      "lat": 47.42268371582031,
+      "lng": 8.613987922668457
     },
     {
       "key": "104586",
@@ -6945,6 +7617,20 @@
       "canton": "NE",
       "lat": 47.020973205566406,
       "lng": 6.9480791091918945
+    },
+    {
+      "key": "105508",
+      "category": "Brevet Basis Pool",
+      "city": "Dietlikon",
+      "first_date": "2027-04-19",
+      "last_date": "2027-04-19",
+      "company": "Schweizerischer Badmeisterverband SBV",
+      "participation_max": 12,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105508",
+      "canton": "ZH",
+      "lat": 47.42268371582031,
+      "lng": 8.613987922668457
     },
     {
       "key": "104569",
@@ -7297,6 +7983,20 @@
       "lng": 8.362970352172852
     },
     {
+      "key": "105473",
+      "category": "Brevet Plus Pool",
+      "city": "Porrentruy",
+      "first_date": "2027-04-25",
+      "last_date": "2027-04-25",
+      "company": "SSS Porrentruy",
+      "participation_max": 18,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105473",
+      "canton": "JU",
+      "lat": 47.42101287841797,
+      "lng": 7.06839656829834
+    },
+    {
       "key": "104572",
       "category": "WK BLS-AED",
       "city": "Cernier",
@@ -7645,6 +8345,20 @@
       "canton": "AI",
       "lat": 47.33292770385742,
       "lng": 9.396230697631836
+    },
+    {
+      "key": "105476",
+      "category": "Brevet Pro Pool",
+      "city": "Porrentruy",
+      "first_date": "2027-05-01",
+      "last_date": "2027-05-02",
+      "company": "SSS Porrentruy",
+      "participation_max": 12,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105476",
+      "canton": "JU",
+      "lat": 47.42101287841797,
+      "lng": 7.06839656829834
     },
     {
       "key": "104573",
@@ -8242,7 +8956,7 @@
       "last_date": "2027-05-22",
       "company": "SSS Section de Boudry",
       "participation_max": 14,
-      "registered": 6,
+      "registered": 9,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105276",
       "canton": null,
       "lat": null,
@@ -8261,6 +8975,20 @@
       "canton": "BL",
       "lat": 47.52326583862305,
       "lng": 7.6465020179748535
+    },
+    {
+      "key": "105464",
+      "category": "Modul See",
+      "city": "Murten",
+      "first_date": "2027-05-22",
+      "last_date": "2027-05-29",
+      "company": "SLRG Büren a. A.",
+      "participation_max": 10,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105464",
+      "canton": "FR",
+      "lat": 46.94218063354492,
+      "lng": 7.174732685089111
     },
     {
       "key": "103513",
@@ -8303,6 +9031,48 @@
       "canton": null,
       "lat": null,
       "lng": null
+    },
+    {
+      "key": "105480",
+      "category": "WK BLS-AED",
+      "city": "Porrentruy",
+      "first_date": "2027-05-23",
+      "last_date": "2027-05-23",
+      "company": "SSS Porrentruy",
+      "participation_max": 16,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105480",
+      "canton": "JU",
+      "lat": 47.42101287841797,
+      "lng": 7.06839656829834
+    },
+    {
+      "key": "105483",
+      "category": "WK Pool Plus",
+      "city": "Porrentruy",
+      "first_date": "2027-05-23",
+      "last_date": "2027-05-23",
+      "company": "SSS Porrentruy",
+      "participation_max": 16,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105483",
+      "canton": "JU",
+      "lat": 47.42101287841797,
+      "lng": 7.06839656829834
+    },
+    {
+      "key": "105486",
+      "category": "WK Pool Pro",
+      "city": "Porrentruy",
+      "first_date": "2027-05-23",
+      "last_date": "2027-05-23",
+      "company": "SSS Porrentruy",
+      "participation_max": 16,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105486",
+      "canton": "JU",
+      "lat": 47.42101287841797,
+      "lng": 7.06839656829834
     },
     {
       "key": "104404",
@@ -14059,5 +14829,5 @@
       "lng": null
     }
   ],
-  "geocoded_at": "2026-12-18T02:51:15+0000"
+  "geocoded_at": "2026-12-18T08:56:18+0000"
 }
