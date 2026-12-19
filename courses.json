@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-12-19T15:13:39+0000",
-  "count": 1049,
+  "scraped_at": "2026-12-19T19:22:54+0000",
+  "count": 1048,
   "courses": [
     {
       "key": "103820",
@@ -379,20 +379,6 @@
       "canton": "AG",
       "lat": 47.39103698730469,
       "lng": 8.046090126037598
-    },
-    {
-      "key": "101248",
-      "category": "Modul BLS-AED",
-      "city": "Herzogenbuchsee",
-      "first_date": "2026-12-19",
-      "last_date": "2026-12-19",
-      "company": "Schweizerischer Badmeisterverband SBV",
-      "participation_max": 3,
-      "registered": 3,
-      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=101248",
-      "canton": "BE",
-      "lat": 47.185791015625,
-      "lng": 7.711877822875977
     },
     {
       "key": "103315",
@@ -780,7 +766,7 @@
       "last_date": "2027-01-18",
       "company": "SLRG Oberwil",
       "participation_max": 16,
-      "registered": 5,
+      "registered": 6,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104740",
       "canton": "BL",
       "lat": 47.51921463012695,
@@ -1284,7 +1270,7 @@
       "last_date": "2027-01-10",
       "company": "SLRG Sektion Züri",
       "participation_max": 24,
-      "registered": 18,
+      "registered": 19,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104414",
       "canton": null,
       "lat": null,
@@ -1872,7 +1858,7 @@
       "last_date": "2027-01-17",
       "company": "Schweizerischer Badmeisterverband SBV",
       "participation_max": 10,
-      "registered": 4,
+      "registered": 5,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104780",
       "canton": "AG",
       "lat": 47.41796112060547,
@@ -2082,7 +2068,7 @@
       "last_date": "2027-01-27",
       "company": "SLRG Oberwil",
       "participation_max": 16,
-      "registered": 3,
+      "registered": 5,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104742",
       "canton": "BL",
       "lat": 47.51921463012695,
@@ -2110,7 +2096,7 @@
       "last_date": "2027-01-20",
       "company": "Association Romande des Maîtres de Bains ARMB",
       "participation_max": 12,
-      "registered": 4,
+      "registered": 5,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105311",
       "canton": "VD",
       "lat": 46.47946548461914,
@@ -2222,7 +2208,7 @@
       "last_date": "2027-01-23",
       "company": "SLRG Aarau",
       "participation_max": 12,
-      "registered": 5,
+      "registered": 6,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104042",
       "canton": "AG",
       "lat": 47.39103698730469,
@@ -8018,7 +8004,7 @@
       "last_date": "2027-04-28",
       "company": "SLRG Mittelrheintal",
       "participation_max": 16,
-      "registered": 0,
+      "registered": 1,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105367",
       "canton": "SG",
       "lat": 47.411685943603516,
@@ -14689,5 +14675,5 @@
       "lng": null
     }
   ],
-  "geocoded_at": "2026-12-19T15:13:39+0000"
+  "geocoded_at": "2026-12-19T19:22:55+0000"
 }
