@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-12-19T19:22:54+0000",
-  "count": 1048,
+  "scraped_at": "2026-12-19T22:36:54+0000",
+  "count": 1047,
   "courses": [
     {
       "key": "103820",
@@ -362,20 +362,6 @@
       "participation_max": 6,
       "registered": 6,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=99417",
-      "canton": "AG",
-      "lat": 47.39103698730469,
-      "lng": 8.046090126037598
-    },
-    {
-      "key": "99425",
-      "category": "WK BLS-AED",
-      "city": "Aarau",
-      "first_date": "2026-12-19",
-      "last_date": "2026-12-19",
-      "company": "SLRG Aarau",
-      "participation_max": 8,
-      "registered": 8,
-      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=99425",
       "canton": "AG",
       "lat": 47.39103698730469,
       "lng": 8.046090126037598
@@ -1256,7 +1242,7 @@
       "last_date": "2027-01-09",
       "company": "Société Suisse de Sauvetage",
       "participation_max": 16,
-      "registered": 9,
+      "registered": 10,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105222",
       "canton": "NE",
       "lat": 47.11421203613281,
@@ -2474,7 +2460,7 @@
       "last_date": "2027-01-24",
       "company": "SSS Genève",
       "participation_max": 16,
-      "registered": 0,
+      "registered": 1,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105348",
       "canton": "VD",
       "lat": 46.3162727355957,
@@ -3272,7 +3258,7 @@
       "last_date": "2027-02-07",
       "company": "SLRG Sektion Züri",
       "participation_max": 24,
-      "registered": 12,
+      "registered": 11,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104544",
       "canton": null,
       "lat": null,
@@ -4476,7 +4462,7 @@
       "last_date": "2027-02-27",
       "company": "SLRG Baden-Brugg",
       "participation_max": 12,
-      "registered": 0,
+      "registered": 1,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105242",
       "canton": null,
       "lat": null,
@@ -5274,7 +5260,7 @@
       "last_date": "2027-03-13",
       "company": "SLRG Limpachtal",
       "participation_max": 10,
-      "registered": 3,
+      "registered": 4,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104964",
       "canton": "BE",
       "lat": 47.13738250732422,
@@ -6086,7 +6072,7 @@
       "last_date": "2027-04-29",
       "company": "SLRG Höngg",
       "participation_max": 16,
-      "registered": 1,
+      "registered": 2,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=103687",
       "canton": "ZH",
       "lat": 47.37721252441406,
@@ -10132,7 +10118,7 @@
       "last_date": "2027-06-17",
       "company": "SLRG Mittelrheintal",
       "participation_max": 10,
-      "registered": 3,
+      "registered": 2,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105371",
       "canton": "SG",
       "lat": 47.3646125793457,
@@ -14675,5 +14661,5 @@
       "lng": null
     }
   ],
-  "geocoded_at": "2026-12-19T19:22:55+0000"
+  "geocoded_at": "2026-12-19T22:36:54+0000"
 }
