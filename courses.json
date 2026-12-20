@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-12-19T22:36:54+0000",
-  "count": 1047,
+  "scraped_at": "2026-12-20T01:29:46+0000",
+  "count": 1043,
   "courses": [
     {
       "key": "103820",
@@ -339,34 +339,6 @@
       "lng": 6.232627868652344
     },
     {
-      "key": "99410",
-      "category": "WK Pool Plus",
-      "city": "Aarau",
-      "first_date": "2026-12-19",
-      "last_date": "2026-12-19",
-      "company": "SLRG Aarau",
-      "participation_max": 8,
-      "registered": 8,
-      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=99410",
-      "canton": "AG",
-      "lat": 47.39103698730469,
-      "lng": 8.046090126037598
-    },
-    {
-      "key": "99417",
-      "category": "WK Pool Pro",
-      "city": "Aarau",
-      "first_date": "2026-12-19",
-      "last_date": "2026-12-19",
-      "company": "SLRG Aarau",
-      "participation_max": 6,
-      "registered": 6,
-      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=99417",
-      "canton": "AG",
-      "lat": 47.39103698730469,
-      "lng": 8.046090126037598
-    },
-    {
       "key": "103315",
       "category": "WK BLS-AED",
       "city": "Porrentruy",
@@ -388,7 +360,7 @@
       "last_date": "2026-12-19",
       "company": "SSS Porrentruy",
       "participation_max": 16,
-      "registered": 6,
+      "registered": 5,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=103316",
       "canton": "JU",
       "lat": 47.42101287841797,
@@ -507,20 +479,6 @@
       "lng": 7.161526203155518
     },
     {
-      "key": "104778",
-      "category": "Jugendbrevet",
-      "city": "Balgach",
-      "first_date": "2026-12-19",
-      "last_date": "2026-12-20",
-      "company": "SLRG Mittelrheintal",
-      "participation_max": 16,
-      "registered": 8,
-      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104778",
-      "canton": "SG",
-      "lat": 47.396480560302734,
-      "lng": 9.608860969543457
-    },
-    {
       "key": "105132",
       "category": "Modul BLS-AED",
       "city": "",
@@ -575,20 +533,6 @@
       "canton": "SG",
       "lat": 47.00428009033203,
       "lng": 9.317394256591797
-    },
-    {
-      "key": "105409",
-      "category": "Modul BLS-AED",
-      "city": "",
-      "first_date": "2026-12-19",
-      "last_date": "2026-12-19",
-      "company": "SSS Flippers Team",
-      "participation_max": 5,
-      "registered": 0,
-      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105409",
-      "canton": null,
-      "lat": null,
-      "lng": null
     },
     {
       "key": "105450",
@@ -14661,5 +14605,5 @@
       "lng": null
     }
   ],
-  "geocoded_at": "2026-12-19T22:36:54+0000"
+  "geocoded_at": "2026-12-20T01:29:46+0000"
 }
