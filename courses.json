@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-12-20T07:12:46+0000",
-  "count": 1043,
+  "scraped_at": "2026-12-20T13:51:44+0000",
+  "count": 1035,
   "courses": [
     {
       "key": "103820",
@@ -113,20 +113,6 @@
       "canton": "LU",
       "lat": 47.178199768066406,
       "lng": 8.10302734375
-    },
-    {
-      "key": "104845",
-      "category": "Modul BLS-AED",
-      "city": "Wattwil",
-      "first_date": "2026-11-18",
-      "last_date": "2026-12-20",
-      "company": "Kantonsschule Wattwil",
-      "participation_max": 50,
-      "registered": 39,
-      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104845",
-      "canton": "SG",
-      "lat": 47.29384231567383,
-      "lng": 9.086000442504883
     },
     {
       "key": "102598",
@@ -339,62 +325,6 @@
       "lng": 6.232627868652344
     },
     {
-      "key": "103315",
-      "category": "WK BLS-AED",
-      "city": "Porrentruy",
-      "first_date": "2026-12-19",
-      "last_date": "2026-12-19",
-      "company": "SSS Porrentruy",
-      "participation_max": 16,
-      "registered": 9,
-      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=103315",
-      "canton": "JU",
-      "lat": 47.42101287841797,
-      "lng": 7.06839656829834
-    },
-    {
-      "key": "103316",
-      "category": "WK Pool Plus",
-      "city": "Porrentruy",
-      "first_date": "2026-12-19",
-      "last_date": "2026-12-19",
-      "company": "SSS Porrentruy",
-      "participation_max": 16,
-      "registered": 5,
-      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=103316",
-      "canton": "JU",
-      "lat": 47.42101287841797,
-      "lng": 7.06839656829834
-    },
-    {
-      "key": "103318",
-      "category": "WK Pool Pro",
-      "city": "Porrentruy",
-      "first_date": "2026-12-19",
-      "last_date": "2026-12-19",
-      "company": "SSS Porrentruy",
-      "participation_max": 16,
-      "registered": 5,
-      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=103318",
-      "canton": "JU",
-      "lat": 47.42101287841797,
-      "lng": 7.06839656829834
-    },
-    {
-      "key": "103495",
-      "category": "Brevet Plus Pool",
-      "city": "",
-      "first_date": "2026-12-19",
-      "last_date": "2027-01-03",
-      "company": "SLRG Rafzerfeld",
-      "participation_max": 5,
-      "registered": 5,
-      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=103495",
-      "canton": null,
-      "lat": null,
-      "lng": null
-    },
-    {
       "key": "103862",
       "category": "WK BLS-AED",
       "city": "Langnau im Emmental",
@@ -451,20 +381,6 @@
       "lng": 7.804457187652588
     },
     {
-      "key": "104300",
-      "category": "Brevet Pro Pool",
-      "city": "Clarens",
-      "first_date": "2026-12-19",
-      "last_date": "2026-12-20",
-      "company": "SSS Riviera",
-      "participation_max": 16,
-      "registered": 14,
-      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104300",
-      "canton": "VD",
-      "lat": 46.44438552856445,
-      "lng": 6.891254425048828
-    },
-    {
       "key": "104302",
       "category": "WK BLS-AED",
       "city": "Charmey (Gruyère)",
@@ -488,20 +404,6 @@
       "participation_max": 8,
       "registered": 7,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105132",
-      "canton": null,
-      "lat": null,
-      "lng": null
-    },
-    {
-      "key": "105133",
-      "category": "Brevet Basis Pool",
-      "city": "",
-      "first_date": "2026-12-19",
-      "last_date": "2026-12-20",
-      "company": "SLRG Zug",
-      "participation_max": 8,
-      "registered": 6,
-      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105133",
       "canton": null,
       "lat": null,
       "lng": null
@@ -628,20 +530,6 @@
       "participation_max": 32,
       "registered": 29,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=99301",
-      "canton": null,
-      "lat": null,
-      "lng": null
-    },
-    {
-      "key": "103496",
-      "category": "WK Pool Plus",
-      "city": "",
-      "first_date": "2027-01-02",
-      "last_date": "2027-01-03",
-      "company": "SLRG Rafzerfeld",
-      "participation_max": 14,
-      "registered": 12,
-      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=103496",
       "canton": null,
       "lat": null,
       "lng": null
@@ -808,7 +696,7 @@
       "last_date": "2027-01-21",
       "company": "SLRG Winterthur",
       "participation_max": 22,
-      "registered": 8,
+      "registered": 7,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104008",
       "canton": "ZH",
       "lat": 47.49905014038086,
@@ -822,7 +710,7 @@
       "last_date": "2027-01-28",
       "company": "SLRG Sektion Bern",
       "participation_max": 16,
-      "registered": 11,
+      "registered": 12,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104865",
       "canton": "BE",
       "lat": 46.954559326171875,
@@ -2208,7 +2096,7 @@
       "last_date": "2027-01-23",
       "company": "SLRG Solothurn",
       "participation_max": 8,
-      "registered": 7,
+      "registered": 8,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104785",
       "canton": "SO",
       "lat": 47.18130111694336,
@@ -2964,7 +2852,7 @@
       "last_date": "2027-01-31",
       "company": "SLRG Kloten",
       "participation_max": 18,
-      "registered": 0,
+      "registered": 1,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105523",
       "canton": "ZH",
       "lat": 47.42268371582031,
@@ -3439,8 +3327,8 @@
       "first_date": "2027-02-13",
       "last_date": "2027-02-13",
       "company": "SLRG Solothurn",
-      "participation_max": 12,
-      "registered": 12,
+      "participation_max": 13,
+      "registered": 13,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=103676",
       "canton": null,
       "lat": null,
@@ -3552,7 +3440,7 @@
       "last_date": "2027-02-14",
       "company": "SSS Vallée de Joux",
       "participation_max": 8,
-      "registered": 1,
+      "registered": 2,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105363",
       "canton": "VD",
       "lat": 46.60649871826172,
@@ -3566,7 +3454,7 @@
       "last_date": "2027-02-14",
       "company": "BESJ Bund Evangelischer Schweizer Jungscharen",
       "participation_max": 12,
-      "registered": 2,
+      "registered": 5,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104862",
       "canton": "BE",
       "lat": 46.654029846191406,
@@ -3902,7 +3790,7 @@
       "last_date": "2027-02-20",
       "company": "SLRG Winterthur",
       "participation_max": 20,
-      "registered": 13,
+      "registered": 14,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104232",
       "canton": "ZH",
       "lat": 47.37721252441406,
@@ -14605,5 +14493,5 @@
       "lng": null
     }
   ],
-  "geocoded_at": "2026-12-20T07:12:46+0000"
+  "geocoded_at": "2026-12-20T13:51:44+0000"
 }
