@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-12-20T17:59:38+0000",
-  "count": 1033,
+  "scraped_at": "2026-12-20T21:05:48+0000",
+  "count": 1031,
   "courses": [
     {
       "key": "103820",
@@ -367,20 +367,6 @@
       "lng": 7.161526203155518
     },
     {
-      "key": "105225",
-      "category": "WK BLS-AED",
-      "city": "Mels",
-      "first_date": "2026-12-19",
-      "last_date": "2026-12-19",
-      "company": "SLRG Sarganserland",
-      "participation_max": 6,
-      "registered": 2,
-      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105225",
-      "canton": "SG",
-      "lat": 47.00428009033203,
-      "lng": 9.317394256591797
-    },
-    {
       "key": "105450",
       "category": "WK BLS-AED",
       "city": "",
@@ -460,20 +446,6 @@
       "participation_max": 6,
       "registered": 4,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104447",
-      "canton": null,
-      "lat": null,
-      "lng": null
-    },
-    {
-      "key": "99301",
-      "category": "WK BLS-AED",
-      "city": "",
-      "first_date": "2027-01-02",
-      "last_date": "2027-01-03",
-      "company": "SLRG Rafzerfeld",
-      "participation_max": 32,
-      "registered": 29,
-      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=99301",
       "canton": null,
       "lat": null,
       "lng": null
@@ -696,7 +668,7 @@
       "last_date": "2027-01-07",
       "company": "SSS Sion",
       "participation_max": 12,
-      "registered": 2,
+      "registered": 3,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105145",
       "canton": "VS",
       "lat": 46.21693801879883,
@@ -850,7 +822,7 @@
       "last_date": "2027-01-09",
       "company": "SLRG Pfäffikon",
       "participation_max": 12,
-      "registered": 6,
+      "registered": 7,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=103583",
       "canton": "ZH",
       "lat": 47.37028121948242,
@@ -2306,7 +2278,7 @@
       "last_date": "2027-03-01",
       "company": "SSS Delémont",
       "participation_max": 12,
-      "registered": 7,
+      "registered": 8,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104338",
       "canton": "JU",
       "lat": 47.37165451049805,
@@ -3874,7 +3846,7 @@
       "last_date": "2027-02-21",
       "company": "SSS Porrentruy",
       "participation_max": 16,
-      "registered": 0,
+      "registered": 1,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105488",
       "canton": "JU",
       "lat": 47.42101287841797,
@@ -3902,7 +3874,7 @@
       "last_date": "2027-02-21",
       "company": "SSS Porrentruy",
       "participation_max": 16,
-      "registered": 0,
+      "registered": 1,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105490",
       "canton": "JU",
       "lat": 47.42101287841797,
@@ -5022,7 +4994,7 @@
       "last_date": "2027-03-13",
       "company": "SLRG Ermatingen",
       "participation_max": 12,
-      "registered": 11,
+      "registered": 12,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104581",
       "canton": "TG",
       "lat": 47.655548095703125,
@@ -8102,7 +8074,7 @@
       "last_date": "2027-05-07",
       "company": "SLRG Sektion Bern",
       "participation_max": 12,
-      "registered": 0,
+      "registered": 1,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105273",
       "canton": "BE",
       "lat": 46.954559326171875,
@@ -9768,7 +9740,7 @@
       "last_date": "2027-06-13",
       "company": "SLRG Arbon",
       "participation_max": 12,
-      "registered": 0,
+      "registered": 1,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105414",
       "canton": "TG",
       "lat": 47.51548385620117,
@@ -14465,5 +14437,5 @@
       "lng": null
     }
   ],
-  "geocoded_at": "2026-12-20T17:59:38+0000"
+  "geocoded_at": "2026-12-20T21:05:48+0000"
 }
