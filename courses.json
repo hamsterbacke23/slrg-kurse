@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-12-21T00:47:09+0000",
-  "count": 1024,
+  "scraped_at": "2026-12-21T06:31:16+0000",
+  "count": 1029,
   "courses": [
     {
       "key": "103820",
@@ -2439,6 +2439,20 @@
       "lng": 9.608860969543457
     },
     {
+      "key": "105407",
+      "category": "Brevet Basis Pool",
+      "city": "Balzers",
+      "first_date": "2027-01-28",
+      "last_date": "2027-01-28",
+      "company": "SLRG Sarganserland",
+      "participation_max": 12,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105407",
+      "canton": "FL",
+      "lat": 47.06768,
+      "lng": 9.50294
+    },
+    {
       "key": "103500",
       "category": "WK Pool Basis",
       "city": "Zug",
@@ -2479,6 +2493,48 @@
       "canton": null,
       "lat": null,
       "lng": null
+    },
+    {
+      "key": "105421",
+      "category": "WK Pool Basis",
+      "city": "Mels",
+      "first_date": "2027-01-29",
+      "last_date": "2027-01-29",
+      "company": "SLRG Sarganserland",
+      "participation_max": 5,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105421",
+      "canton": "SG",
+      "lat": 47.00428009033203,
+      "lng": 9.317394256591797
+    },
+    {
+      "key": "105422",
+      "category": "WK Pool Plus",
+      "city": "Mels",
+      "first_date": "2027-01-29",
+      "last_date": "2027-01-29",
+      "company": "SLRG Sarganserland",
+      "participation_max": 5,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105422",
+      "canton": "SG",
+      "lat": 47.00428009033203,
+      "lng": 9.317394256591797
+    },
+    {
+      "key": "105423",
+      "category": "WK Pool Pro",
+      "city": "Mels",
+      "first_date": "2027-01-29",
+      "last_date": "2027-01-29",
+      "company": "SLRG Sarganserland",
+      "participation_max": 4,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105423",
+      "canton": "SG",
+      "lat": 47.00428009033203,
+      "lng": 9.317394256591797
     },
     {
       "key": "103639",
@@ -2633,6 +2689,20 @@
       "canton": "BE",
       "lat": 46.695247650146484,
       "lng": 7.84113883972168
+    },
+    {
+      "key": "105424",
+      "category": "Brevet Plus Pool",
+      "city": "Mels",
+      "first_date": "2027-01-30",
+      "last_date": "2027-01-30",
+      "company": "SLRG Sarganserland",
+      "participation_max": 12,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105424",
+      "canton": "SG",
+      "lat": 47.00428009033203,
+      "lng": 9.317394256591797
     },
     {
       "key": "105339",
@@ -3034,7 +3104,7 @@
       "last_date": "2027-02-11",
       "company": "SLRG Höngg",
       "participation_max": 12,
-      "registered": 5,
+      "registered": 6,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=103693",
       "canton": "ZH",
       "lat": 47.37721252441406,
@@ -14339,5 +14409,5 @@
       "lng": null
     }
   ],
-  "geocoded_at": "2026-12-21T00:47:09+0000"
+  "geocoded_at": "2026-12-21T06:31:16+0000"
 }
