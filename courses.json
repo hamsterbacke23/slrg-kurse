@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-12-20T21:05:48+0000",
-  "count": 1031,
+  "scraped_at": "2026-12-21T00:47:09+0000",
+  "count": 1024,
   "courses": [
     {
       "key": "103820",
@@ -297,20 +297,6 @@
       "lng": 6.232627868652344
     },
     {
-      "key": "103862",
-      "category": "WK BLS-AED",
-      "city": "Langnau im Emmental",
-      "first_date": "2026-12-19",
-      "last_date": "2026-12-19",
-      "company": "SLRG Emmental",
-      "participation_max": 8,
-      "registered": 8,
-      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=103862",
-      "canton": "BE",
-      "lat": 46.954750061035156,
-      "lng": 7.804457187652588
-    },
-    {
       "key": "103863",
       "category": "WK Pool Basis",
       "city": "Langnau im Emmental",
@@ -320,34 +306,6 @@
       "participation_max": 2,
       "registered": 2,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=103863",
-      "canton": "BE",
-      "lat": 46.954750061035156,
-      "lng": 7.804457187652588
-    },
-    {
-      "key": "103864",
-      "category": "WK Pool Plus",
-      "city": "Langnau im Emmental",
-      "first_date": "2026-12-19",
-      "last_date": "2026-12-19",
-      "company": "SLRG Emmental",
-      "participation_max": 8,
-      "registered": 8,
-      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=103864",
-      "canton": "BE",
-      "lat": 46.954750061035156,
-      "lng": 7.804457187652588
-    },
-    {
-      "key": "103865",
-      "category": "WK Pool Pro",
-      "city": "Langnau im Emmental",
-      "first_date": "2026-12-19",
-      "last_date": "2026-12-19",
-      "company": "SLRG Emmental",
-      "participation_max": 4,
-      "registered": 4,
-      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=103865",
       "canton": "BE",
       "lat": 46.954750061035156,
       "lng": 7.804457187652588
@@ -376,34 +334,6 @@
       "participation_max": 3,
       "registered": 0,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105450",
-      "canton": null,
-      "lat": null,
-      "lng": null
-    },
-    {
-      "key": "104869",
-      "category": "Brevet Basis Pool",
-      "city": "Meyrin",
-      "first_date": "2026-12-20",
-      "last_date": "2026-12-20",
-      "company": "SSS Meyrin",
-      "participation_max": 16,
-      "registered": 16,
-      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104869",
-      "canton": "GE",
-      "lat": 46.232147216796875,
-      "lng": 6.076141357421875
-    },
-    {
-      "key": "105410",
-      "category": "Modul Fluss",
-      "city": "",
-      "first_date": "2026-12-20",
-      "last_date": "2026-12-20",
-      "company": "SSS Flippers Team",
-      "participation_max": 3,
-      "registered": 0,
-      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105410",
       "canton": null,
       "lat": null,
       "lng": null
@@ -668,7 +598,7 @@
       "last_date": "2027-01-07",
       "company": "SSS Sion",
       "participation_max": 12,
-      "registered": 3,
+      "registered": 2,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105145",
       "canton": "VS",
       "lat": 46.21693801879883,
@@ -1093,20 +1023,6 @@
       "canton": "NE",
       "lat": 47.0006217956543,
       "lng": 6.92034387588501
-    },
-    {
-      "key": "104602",
-      "category": "WK BLS-AED",
-      "city": "",
-      "first_date": "2027-01-11",
-      "last_date": "2027-01-13",
-      "company": "SLRG Weinfelden",
-      "participation_max": 24,
-      "registered": 5,
-      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104602",
-      "canton": null,
-      "lat": null,
-      "lng": null
     },
     {
       "key": "104786",
@@ -1578,7 +1494,7 @@
       "last_date": "2027-01-17",
       "company": "SLRG Emmental",
       "participation_max": 13,
-      "registered": 12,
+      "registered": 13,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104323",
       "canton": "BE",
       "lat": 46.954750061035156,
@@ -1667,20 +1583,6 @@
       "canton": "FR",
       "lat": 46.69870376586914,
       "lng": 6.923159599304199
-    },
-    {
-      "key": "104603",
-      "category": "WK Pool Plus",
-      "city": "",
-      "first_date": "2027-01-18",
-      "last_date": "2027-01-18",
-      "company": "SLRG Weinfelden",
-      "participation_max": 12,
-      "registered": 4,
-      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104603",
-      "canton": null,
-      "lat": null,
-      "lng": null
     },
     {
       "key": "104783",
@@ -14437,5 +14339,5 @@
       "lng": null
     }
   ],
-  "geocoded_at": "2026-12-20T21:05:48+0000"
+  "geocoded_at": "2026-12-21T00:47:09+0000"
 }
