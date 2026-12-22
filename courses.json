@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-12-22T19:41:33+0000",
-  "count": 1032,
+  "scraped_at": "2026-12-22T23:59:16+0000",
+  "count": 1031,
   "courses": [
     {
       "key": "104731",
@@ -127,20 +127,6 @@
       "canton": "LU",
       "lat": 47.178199768066406,
       "lng": 8.10302734375
-    },
-    {
-      "key": "102598",
-      "category": "Jugendbrevet",
-      "city": "",
-      "first_date": "2026-11-21",
-      "last_date": "2027-02-27",
-      "company": "SLRG Rafzerfeld",
-      "participation_max": 4,
-      "registered": 0,
-      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=102598",
-      "canton": null,
-      "lat": null,
-      "lng": null
     },
     {
       "key": "103638",
@@ -668,7 +654,7 @@
       "last_date": "2027-01-08",
       "company": "SSS Romont",
       "participation_max": 12,
-      "registered": 8,
+      "registered": 9,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=103640",
       "canton": null,
       "lat": null,
@@ -1116,7 +1102,7 @@
       "last_date": "2027-01-19",
       "company": "SSS Genève",
       "participation_max": 16,
-      "registered": 11,
+      "registered": 12,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=102700",
       "canton": null,
       "lat": null,
@@ -1830,7 +1816,7 @@
       "last_date": "2027-01-23",
       "company": "SLRG Sektion Züri",
       "participation_max": 14,
-      "registered": 4,
+      "registered": 5,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104484",
       "canton": null,
       "lat": null,
@@ -2488,7 +2474,7 @@
       "last_date": "2027-01-30",
       "company": "SSS Genève",
       "participation_max": 15,
-      "registered": 13,
+      "registered": 14,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=103639",
       "canton": null,
       "lat": null,
@@ -2516,7 +2502,7 @@
       "last_date": "2027-01-30",
       "company": "SLRG Region Ost",
       "participation_max": 16,
-      "registered": 4,
+      "registered": 5,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104118",
       "canton": null,
       "lat": null,
@@ -2530,7 +2516,7 @@
       "last_date": "2027-02-13",
       "company": "SLRG Region Ost",
       "participation_max": 12,
-      "registered": 5,
+      "registered": 6,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104121",
       "canton": null,
       "lat": null,
@@ -10384,7 +10370,7 @@
       "last_date": "2027-06-26",
       "company": "SLRG Ermatingen",
       "participation_max": 10,
-      "registered": 0,
+      "registered": 1,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104589",
       "canton": "TG",
       "lat": 47.655548095703125,
@@ -11014,7 +11000,7 @@
       "last_date": "2027-08-15",
       "company": "SLRG Region Nordwest",
       "participation_max": 15,
-      "registered": 0,
+      "registered": 1,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104659",
       "canton": "AG",
       "lat": 47.474945068359375,
@@ -14451,5 +14437,5 @@
       "lng": null
     }
   ],
-  "geocoded_at": "2026-12-22T19:41:33+0000"
+  "geocoded_at": "2026-12-22T23:59:17+0000"
 }
