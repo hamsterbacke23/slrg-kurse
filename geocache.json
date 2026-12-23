@@ -1148,6 +1148,12 @@
     "lat": 47.127777099609375,
     "lng": 8.643309593200684
   },
+  "Obfelden": {
+    "canton": "ZH",
+    "label": "Obfelden (ZH)",
+    "lat": 47.26207733154297,
+    "lng": 8.41908073425293
+  },
   "Olten": {
     "canton": "SO",
     "label": "Olten (SO)",
