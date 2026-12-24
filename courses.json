@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-12-24T10:59:33+0000",
-  "count": 1052,
+  "scraped_at": "2026-12-24T17:31:59+0000",
+  "count": 1049,
   "courses": [
     {
       "key": "105572",
@@ -199,20 +199,6 @@
       "lng": null
     },
     {
-      "key": "103494",
-      "category": "Brevet Basis Pool",
-      "city": "",
-      "first_date": "2026-12-05",
-      "last_date": "2027-01-03",
-      "company": "SLRG Rafzerfeld",
-      "participation_max": 6,
-      "registered": 6,
-      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=103494",
-      "canton": null,
-      "lat": null,
-      "lng": null
-    },
-    {
       "key": "105294",
       "category": "WK Pool Plus",
       "city": "",
@@ -253,20 +239,6 @@
       "canton": "VD",
       "lat": 46.38344955444336,
       "lng": 6.232627868652344
-    },
-    {
-      "key": "103495",
-      "category": "Brevet Plus Pool",
-      "city": "",
-      "first_date": "2026-12-19",
-      "last_date": "2027-01-03",
-      "company": "SLRG Rafzerfeld",
-      "participation_max": 6,
-      "registered": 6,
-      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=103495",
-      "canton": null,
-      "lat": null,
-      "lng": null
     },
     {
       "key": "103863",
@@ -878,7 +850,7 @@
       "last_date": "2027-01-10",
       "company": "SLRG Sektion Züri",
       "participation_max": 24,
-      "registered": 20,
+      "registered": 21,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104414",
       "canton": null,
       "lat": null,
@@ -1389,20 +1361,6 @@
       "lng": 8.953682899475098
     },
     {
-      "key": "105502",
-      "category": "Brevet Pro Pool",
-      "city": "",
-      "first_date": "2027-01-16",
-      "last_date": "2027-03-31",
-      "company": "SLRG Rafzerfeld",
-      "participation_max": 3,
-      "registered": 0,
-      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105502",
-      "canton": null,
-      "lat": null,
-      "lng": null
-    },
-    {
       "key": "104323",
       "category": "Brevet Basis Pool",
       "city": "Langnau im Emmental",
@@ -1452,7 +1410,7 @@
       "last_date": "2027-01-17",
       "company": "SSS Porrentruy",
       "participation_max": 16,
-      "registered": 4,
+      "registered": 5,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105478",
       "canton": "JU",
       "lat": 47.42101287841797,
@@ -2152,7 +2110,7 @@
       "last_date": "2027-02-01",
       "company": "SLRG Basel",
       "participation_max": 16,
-      "registered": 8,
+      "registered": 9,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104398",
       "canton": "BL",
       "lat": 47.483455657958984,
@@ -2474,7 +2432,7 @@
       "last_date": "2027-01-29",
       "company": "SLRG Sarganserland",
       "participation_max": 5,
-      "registered": 2,
+      "registered": 3,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105421",
       "canton": "SG",
       "lat": 47.00428009033203,
@@ -2978,7 +2936,7 @@
       "last_date": "2027-02-07",
       "company": "SSS Porrentruy",
       "participation_max": 12,
-      "registered": 1,
+      "registered": 2,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105474",
       "canton": "JU",
       "lat": 47.42101287841797,
@@ -3944,7 +3902,7 @@
       "last_date": "2027-03-15",
       "company": "SSS Romont",
       "participation_max": 12,
-      "registered": 3,
+      "registered": 4,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104501",
       "canton": "FR",
       "lat": 46.69870376586914,
@@ -4224,7 +4182,7 @@
       "last_date": "2027-02-26",
       "company": "SLRG Limpachtal",
       "participation_max": 8,
-      "registered": 4,
+      "registered": 5,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104963",
       "canton": "BE",
       "lat": 47.13738250732422,
@@ -5022,7 +4980,7 @@
       "last_date": "2027-03-13",
       "company": "SLRG Region Ost",
       "participation_max": 16,
-      "registered": 4,
+      "registered": 5,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104119",
       "canton": null,
       "lat": null,
@@ -14731,5 +14689,5 @@
       "lng": null
     }
   ],
-  "geocoded_at": "2026-12-24T10:59:33+0000"
+  "geocoded_at": "2026-12-24T17:32:00+0000"
 }
