@@ -1,21 +1,7 @@
 {
-  "scraped_at": "2026-12-24T17:31:59+0000",
-  "count": 1049,
+  "scraped_at": "2026-12-24T22:15:08+0000",
+  "count": 1047,
   "courses": [
-    {
-      "key": "105572",
-      "category": "WK BLS-AED",
-      "city": "",
-      "first_date": "2026-02-25",
-      "last_date": "2026-02-25",
-      "company": "SLRG Rafzerfeld",
-      "participation_max": 4,
-      "registered": 0,
-      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105572",
-      "canton": null,
-      "lat": null,
-      "lng": null
-    },
     {
       "key": "104731",
       "category": "Jugendbrevet",
@@ -292,20 +278,6 @@
       "participation_max": 16,
       "registered": 9,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104564",
-      "canton": null,
-      "lat": null,
-      "lng": null
-    },
-    {
-      "key": "99301",
-      "category": "WK BLS-AED",
-      "city": "",
-      "first_date": "2027-01-02",
-      "last_date": "2027-01-03",
-      "company": "SLRG Rafzerfeld",
-      "participation_max": 32,
-      "registered": 29,
-      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=99301",
       "canton": null,
       "lat": null,
       "lng": null
@@ -14689,5 +14661,5 @@
       "lng": null
     }
   ],
-  "geocoded_at": "2026-12-24T17:32:00+0000"
+  "geocoded_at": "2026-12-24T22:15:08+0000"
 }
