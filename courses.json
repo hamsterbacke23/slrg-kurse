@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-12-25T09:36:28+0000",
-  "count": 1046,
+  "scraped_at": "2026-12-25T16:54:23+0000",
+  "count": 1045,
   "courses": [
     {
       "key": "104731",
@@ -54,20 +54,6 @@
       "participation_max": 22,
       "registered": 21,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104437",
-      "canton": null,
-      "lat": null,
-      "lng": null
-    },
-    {
-      "key": "104728",
-      "category": "WK BLS-AED",
-      "city": "",
-      "first_date": "2026-11-09",
-      "last_date": "2026-11-24",
-      "company": "SLRG Innerschwyz",
-      "participation_max": 35,
-      "registered": 27,
-      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104728",
       "canton": null,
       "lat": null,
       "lng": null
@@ -542,7 +528,7 @@
       "last_date": "2027-01-08",
       "company": "SSS Romont",
       "participation_max": 10,
-      "registered": 9,
+      "registered": 10,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=103640",
       "canton": null,
       "lat": null,
@@ -990,7 +976,7 @@
       "last_date": "2027-01-11",
       "company": "SSS Genève",
       "participation_max": 8,
-      "registered": 1,
+      "registered": 2,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105568",
       "canton": "GE",
       "lat": 46.16372299194336,
@@ -1690,7 +1676,7 @@
       "last_date": "2027-01-23",
       "company": "SLRG Aarau",
       "participation_max": 12,
-      "registered": 5,
+      "registered": 6,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104037",
       "canton": "AG",
       "lat": 47.39103698730469,
@@ -1802,7 +1788,7 @@
       "last_date": "2027-01-24",
       "company": "SSS Genève",
       "participation_max": 16,
-      "registered": 6,
+      "registered": 7,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104840",
       "canton": "VD",
       "lat": 46.55949401855469,
@@ -3216,7 +3202,7 @@
       "last_date": "2027-02-13",
       "company": "SLRG Emmental",
       "participation_max": 6,
-      "registered": 2,
+      "registered": 3,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104463",
       "canton": "BE",
       "lat": 46.954750061035156,
@@ -3608,7 +3594,7 @@
       "last_date": "2027-02-20",
       "company": "SSS Section de Boudry",
       "participation_max": 14,
-      "registered": 10,
+      "registered": 11,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=101672",
       "canton": null,
       "lat": null,
@@ -5302,7 +5288,7 @@
       "last_date": "2027-05-13",
       "company": "SSS Fribourg",
       "participation_max": 12,
-      "registered": 2,
+      "registered": 3,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=103759",
       "canton": "FR",
       "lat": 46.80337142944336,
@@ -6128,7 +6114,7 @@
       "last_date": "2027-04-04",
       "company": "SLRG Sektion Züri",
       "participation_max": 24,
-      "registered": 9,
+      "registered": 10,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104545",
       "canton": null,
       "lat": null,
@@ -14647,5 +14633,5 @@
       "lng": null
     }
   ],
-  "geocoded_at": "2026-12-25T09:36:28+0000"
+  "geocoded_at": "2026-12-25T16:54:23+0000"
 }
