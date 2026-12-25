@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-24T22:15:08+0000",
+  "scraped_at": "2026-12-25T02:48:32+0000",
   "count": 1047,
   "courses": [
     {
@@ -150,7 +150,7 @@
       "last_date": "2026-11-28",
       "company": "SLRG Kloten",
       "participation_max": 4,
-      "registered": 0,
+      "registered": 1,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105158",
       "canton": null,
       "lat": null,
@@ -14661,5 +14661,5 @@
       "lng": null
     }
   ],
-  "geocoded_at": "2026-12-24T22:15:08+0000"
+  "geocoded_at": "2026-12-25T02:48:32+0000"
 }
