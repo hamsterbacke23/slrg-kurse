@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-12-25T02:48:32+0000",
-  "count": 1047,
+  "scraped_at": "2026-12-25T09:36:28+0000",
+  "count": 1046,
   "courses": [
     {
       "key": "104731",
@@ -138,20 +138,6 @@
       "participation_max": 50,
       "registered": 13,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104978",
-      "canton": null,
-      "lat": null,
-      "lng": null
-    },
-    {
-      "key": "105158",
-      "category": "Brevet Basis Pool",
-      "city": "",
-      "first_date": "2026-11-28",
-      "last_date": "2026-11-28",
-      "company": "SLRG Kloten",
-      "participation_max": 4,
-      "registered": 1,
-      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105158",
       "canton": null,
       "lat": null,
       "lng": null
@@ -850,7 +836,7 @@
       "last_date": "2027-01-10",
       "company": "Schweizerischer Badmeisterverband SBV",
       "participation_max": 12,
-      "registered": 5,
+      "registered": 4,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105109",
       "canton": "GL",
       "lat": 47.09866714477539,
@@ -5049,8 +5035,8 @@
       "first_date": "2027-03-13",
       "last_date": "2027-03-13",
       "company": "SLRG Ermatingen",
-      "participation_max": 12,
-      "registered": 12,
+      "participation_max": 14,
+      "registered": 13,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104581",
       "canton": "TG",
       "lat": 47.655548095703125,
@@ -14661,5 +14647,5 @@
       "lng": null
     }
   ],
-  "geocoded_at": "2026-12-25T02:48:32+0000"
+  "geocoded_at": "2026-12-25T09:36:28+0000"
 }
