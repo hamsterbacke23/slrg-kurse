@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-26T19:09:34+0000",
+  "scraped_at": "2026-12-26T23:09:47+0000",
   "count": 1046,
   "courses": [
     {
@@ -3216,7 +3216,7 @@
       "last_date": "2027-02-13",
       "company": "SLRG Emmental",
       "participation_max": 6,
-      "registered": 3,
+      "registered": 4,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104463",
       "canton": "BE",
       "lat": 46.954750061035156,
@@ -9054,7 +9054,7 @@
       "last_date": "2027-05-30",
       "company": "SLRG Region Zürich",
       "participation_max": 40,
-      "registered": 13,
+      "registered": 14,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104145",
       "canton": "GL",
       "lat": 47.1209716796875,
@@ -9068,7 +9068,7 @@
       "last_date": "2027-05-30",
       "company": "SLRG Region Zürich",
       "participation_max": 40,
-      "registered": 15,
+      "registered": 16,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104146",
       "canton": "GL",
       "lat": 47.1209716796875,
@@ -9082,7 +9082,7 @@
       "last_date": "2027-05-30",
       "company": "SLRG Region Zürich",
       "participation_max": 40,
-      "registered": 10,
+      "registered": 11,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104147",
       "canton": "SZ",
       "lat": 47.19688415527344,
@@ -9096,7 +9096,7 @@
       "last_date": "2027-05-29",
       "company": "SLRG Region Zürich",
       "participation_max": 40,
-      "registered": 15,
+      "registered": 16,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104148",
       "canton": "GL",
       "lat": 47.1209716796875,
@@ -9110,7 +9110,7 @@
       "last_date": "2027-05-29",
       "company": "SLRG Region Zürich",
       "participation_max": 40,
-      "registered": 13,
+      "registered": 14,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104149",
       "canton": "GL",
       "lat": 47.1209716796875,
@@ -14647,5 +14647,5 @@
       "lng": null
     }
   ],
-  "geocoded_at": "2026-12-26T19:09:34+0000"
+  "geocoded_at": "2026-12-26T23:09:47+0000"
 }
