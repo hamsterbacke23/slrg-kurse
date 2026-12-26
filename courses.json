@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-12-26T14:29:45+0000",
-  "count": 1045,
+  "scraped_at": "2026-12-26T19:09:34+0000",
+  "count": 1046,
   "courses": [
     {
       "key": "104731",
@@ -253,6 +253,20 @@
       "canton": null,
       "lat": null,
       "lng": null
+    },
+    {
+      "key": "104390",
+      "category": "WK Pool Plus",
+      "city": "Bütschwil",
+      "first_date": "2027-01-02",
+      "last_date": "2027-01-02",
+      "company": "SLRG Rüti",
+      "participation_max": 14,
+      "registered": 8,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104390",
+      "canton": "SG",
+      "lat": 47.35878372192383,
+      "lng": 9.078749656677246
     },
     {
       "key": "104396",
@@ -2600,7 +2614,7 @@
       "last_date": "2027-01-31",
       "company": "SLRG Thun-Oberland",
       "participation_max": 12,
-      "registered": 1,
+      "registered": 2,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105339",
       "canton": "BE",
       "lat": 46.73054504394531,
@@ -4952,7 +4966,7 @@
       "last_date": "2027-03-13",
       "company": "SLRG Emmental",
       "participation_max": 6,
-      "registered": 3,
+      "registered": 4,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104456",
       "canton": "BE",
       "lat": 46.954750061035156,
@@ -7220,7 +7234,7 @@
       "last_date": "2027-04-18",
       "company": "Schweizerischer Badmeisterverband SBV",
       "participation_max": 12,
-      "registered": 2,
+      "registered": 3,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105113",
       "canton": "AG",
       "lat": 47.41796112060547,
@@ -8830,7 +8844,7 @@
       "last_date": "2027-05-24",
       "company": "SLRG Basel",
       "participation_max": 12,
-      "registered": 1,
+      "registered": 0,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104404",
       "canton": "BL",
       "lat": 47.483455657958984,
@@ -10818,7 +10832,7 @@
       "last_date": "2027-07-04",
       "company": "SLRG Richterswil",
       "participation_max": 12,
-      "registered": 0,
+      "registered": 1,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104996",
       "canton": "ZH",
       "lat": 47.20124435424805,
@@ -14633,5 +14647,5 @@
       "lng": null
     }
   ],
-  "geocoded_at": "2026-12-26T14:29:45+0000"
+  "geocoded_at": "2026-12-26T19:09:34+0000"
 }
