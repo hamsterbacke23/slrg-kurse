@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-27T02:58:13+0000",
+  "scraped_at": "2026-12-27T09:43:18+0000",
   "count": 1046,
   "courses": [
     {
@@ -6226,7 +6226,7 @@
       "last_date": "2027-04-05",
       "company": "SLRG Basel",
       "participation_max": 8,
-      "registered": 0,
+      "registered": 2,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105169",
       "canton": null,
       "lat": null,
@@ -6240,7 +6240,7 @@
       "last_date": "2027-04-05",
       "company": "SLRG Basel",
       "participation_max": 15,
-      "registered": 0,
+      "registered": 2,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105170",
       "canton": "BS",
       "lat": 47.5545539855957,
@@ -11504,7 +11504,7 @@
       "last_date": "2027-08-28",
       "company": "SLRG Region Nordwest",
       "participation_max": 24,
-      "registered": 2,
+      "registered": 3,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104810",
       "canton": "FR",
       "lat": 46.80337142944336,
@@ -11518,7 +11518,7 @@
       "last_date": "2027-08-28",
       "company": "SLRG Region Nordwest",
       "participation_max": 24,
-      "registered": 0,
+      "registered": 1,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104811",
       "canton": "FR",
       "lat": 46.80337142944336,
@@ -11532,7 +11532,7 @@
       "last_date": "2027-08-28",
       "company": "SLRG Region Nordwest",
       "participation_max": 24,
-      "registered": 2,
+      "registered": 3,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104812",
       "canton": "FR",
       "lat": 46.80337142944336,
@@ -11630,7 +11630,7 @@
       "last_date": "2027-08-29",
       "company": "SLRG Region Nordwest",
       "participation_max": 24,
-      "registered": 1,
+      "registered": 2,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104817",
       "canton": "FR",
       "lat": 46.80337142944336,
@@ -11658,7 +11658,7 @@
       "last_date": "2027-08-29",
       "company": "SLRG Region Nordwest",
       "participation_max": 24,
-      "registered": 0,
+      "registered": 1,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104819",
       "canton": "FR",
       "lat": 46.80337142944336,
@@ -14647,5 +14647,5 @@
       "lng": null
     }
   ],
-  "geocoded_at": "2026-12-27T02:58:13+0000"
+  "geocoded_at": "2026-12-27T09:43:18+0000"
 }
