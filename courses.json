@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-26T23:09:47+0000",
+  "scraped_at": "2026-12-27T02:58:13+0000",
   "count": 1046,
   "courses": [
     {
@@ -794,7 +794,7 @@
       "last_date": "2027-01-09",
       "company": "Société Suisse de Sauvetage",
       "participation_max": 16,
-      "registered": 12,
+      "registered": 13,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105222",
       "canton": "NE",
       "lat": 47.11421203613281,
@@ -3608,7 +3608,7 @@
       "last_date": "2027-02-20",
       "company": "SSS Section de Boudry",
       "participation_max": 14,
-      "registered": 11,
+      "registered": 12,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=101672",
       "canton": null,
       "lat": null,
@@ -14647,5 +14647,5 @@
       "lng": null
     }
   ],
-  "geocoded_at": "2026-12-26T23:09:47+0000"
+  "geocoded_at": "2026-12-27T02:58:13+0000"
 }
