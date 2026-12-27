@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-27T16:41:43+0000",
+  "scraped_at": "2026-12-27T21:08:31+0000",
   "count": 1045,
   "courses": [
     {
@@ -248,7 +248,7 @@
       "last_date": "2026-12-29",
       "company": "SLRG Frauenfeld",
       "participation_max": 16,
-      "registered": 10,
+      "registered": 11,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104564",
       "canton": null,
       "lat": null,
@@ -346,7 +346,7 @@
       "last_date": "2027-01-04",
       "company": "SLRG Emmental",
       "participation_max": 20,
-      "registered": 1,
+      "registered": 6,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105567",
       "canton": "BE",
       "lat": 46.954750061035156,
@@ -472,7 +472,7 @@
       "last_date": "2027-01-07",
       "company": "SSS Sion",
       "participation_max": 12,
-      "registered": 3,
+      "registered": 4,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105145",
       "canton": "VS",
       "lat": 46.21693801879883,
@@ -1074,7 +1074,7 @@
       "last_date": "2027-02-24",
       "company": "SSS Bellinzona",
       "participation_max": 18,
-      "registered": 8,
+      "registered": 9,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=103740",
       "canton": "TI",
       "lat": 46.21047592163086,
@@ -1158,7 +1158,7 @@
       "last_date": "2027-01-28",
       "company": "Société Suisse de Sauvetage",
       "participation_max": 10,
-      "registered": 4,
+      "registered": 3,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105327",
       "canton": "NE",
       "lat": 47.11421203613281,
@@ -2187,20 +2187,6 @@
       "lng": 8.613987922668457
     },
     {
-      "key": "105527",
-      "category": "Modul BLS-AED",
-      "city": "Dietlikon",
-      "first_date": "2027-01-26",
-      "last_date": "2027-02-16",
-      "company": "SLRG Kloten",
-      "participation_max": 16,
-      "registered": 0,
-      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105527",
-      "canton": "ZH",
-      "lat": 47.42268371582031,
-      "lng": 8.613987922668457
-    },
-    {
       "key": "105547",
       "category": "WK BLS-AED",
       "city": "Langnau im Emmental",
@@ -2306,7 +2292,7 @@
       "last_date": "2027-01-30",
       "company": "SLRG Mittelrheintal",
       "participation_max": 12,
-      "registered": 3,
+      "registered": 5,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105364",
       "canton": "SG",
       "lat": 47.396480560302734,
@@ -3403,6 +3389,20 @@
       "canton": "SG",
       "lat": 47.23091506958008,
       "lng": 8.836261749267578
+    },
+    {
+      "key": "105527",
+      "category": "Modul BLS-AED",
+      "city": "Dietlikon",
+      "first_date": "2027-02-16",
+      "last_date": "2027-02-16",
+      "company": "SLRG Kloten",
+      "participation_max": 16,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105527",
+      "canton": "ZH",
+      "lat": 47.42268371582031,
+      "lng": 8.613987922668457
     },
     {
       "key": "103501",
@@ -5267,20 +5267,6 @@
       "lng": 7.420684814453125
     },
     {
-      "key": "105528",
-      "category": "Modul BLS-AED",
-      "city": "Dietlikon",
-      "first_date": "2027-03-16",
-      "last_date": "2027-03-16",
-      "company": "SLRG Kloten",
-      "participation_max": 16,
-      "registered": 0,
-      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105528",
-      "canton": "ZH",
-      "lat": 47.42268371582031,
-      "lng": 8.613987922668457
-    },
-    {
       "key": "103759",
       "category": "Brevet Pro Pool",
       "city": "Fribourg",
@@ -5609,7 +5595,7 @@
       "first_date": "2027-03-20",
       "last_date": "2027-03-20",
       "company": "SLRG Freiamt-Reusstal",
-      "participation_max": 12,
+      "participation_max": 24,
       "registered": 0,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105549",
       "canton": "ZH",
@@ -5623,7 +5609,7 @@
       "first_date": "2027-03-20",
       "last_date": "2027-03-20",
       "company": "SLRG Freiamt-Reusstal",
-      "participation_max": 12,
+      "participation_max": 24,
       "registered": 0,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105550",
       "canton": "ZH",
@@ -6548,7 +6534,7 @@
       "last_date": "2027-04-10",
       "company": "SLRG Basel",
       "participation_max": 16,
-      "registered": 0,
+      "registered": 1,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105279",
       "canton": "BL",
       "lat": 47.54563903808594,
@@ -8529,6 +8515,20 @@
       "lng": 9.626534461975098
     },
     {
+      "key": "105528",
+      "category": "Modul BLS-AED",
+      "city": "Dietlikon",
+      "first_date": "2027-05-18",
+      "last_date": "2027-05-18",
+      "company": "SLRG Kloten",
+      "participation_max": 16,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105528",
+      "canton": "ZH",
+      "lat": 47.42268371582031,
+      "lng": 8.613987922668457
+    },
+    {
       "key": "104977",
       "category": "Jugendbrevet",
       "city": "Brunnen",
@@ -8564,7 +8564,7 @@
       "last_date": "2027-05-20",
       "company": "SLRG Höngg",
       "participation_max": 12,
-      "registered": 3,
+      "registered": 4,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=103731",
       "canton": "ZH",
       "lat": 47.37721252441406,
@@ -14633,5 +14633,5 @@
       "lng": null
     }
   ],
-  "geocoded_at": "2026-12-27T16:41:43+0000"
+  "geocoded_at": "2026-12-27T21:08:31+0000"
 }
