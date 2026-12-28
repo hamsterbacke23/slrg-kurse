@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-28T01:44:58+0000",
+  "scraped_at": "2026-12-28T08:55:02+0000",
   "count": 1044,
   "courses": [
     {
@@ -1928,7 +1928,7 @@
       "last_date": "2027-01-24",
       "company": "Schweizerischer Badmeisterverband SBV",
       "participation_max": 12,
-      "registered": 4,
+      "registered": 5,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105147",
       "canton": "BE",
       "lat": 47.056617736816406,
@@ -8564,7 +8564,7 @@
       "last_date": "2027-05-22",
       "company": "SLRG Zug",
       "participation_max": 12,
-      "registered": 2,
+      "registered": 3,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=103512",
       "canton": "ZG",
       "lat": 47.151554107666016,
@@ -8718,7 +8718,7 @@
       "last_date": "2027-05-29",
       "company": "SLRG Büren a. A.",
       "participation_max": 10,
-      "registered": 0,
+      "registered": 1,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105464",
       "canton": "FR",
       "lat": 46.94218063354492,
@@ -11084,7 +11084,7 @@
       "last_date": "2027-08-14",
       "company": "SLRG Mittelrheintal",
       "participation_max": 16,
-      "registered": 3,
+      "registered": 4,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105375",
       "canton": "SG",
       "lat": 47.411685943603516,
@@ -14619,5 +14619,5 @@
       "lng": null
     }
   ],
-  "geocoded_at": "2026-12-28T01:44:58+0000"
+  "geocoded_at": "2026-12-28T08:55:02+0000"
 }
