@@ -79,6 +79,12 @@
     "lat": 47.5545539855957,
     "lng": 7.590269565582275
   },
+  "Bademeister AI": {
+    "canton": "AI",
+    "label": "Appenzello (AI)",
+    "lat": 47.33292770385742,
+    "lng": 9.396230697631836
+  },
   "Baden": {
     "canton": "AG",
     "label": "Baden (AG)",
