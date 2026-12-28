@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-12-27T21:08:31+0000",
-  "count": 1045,
+  "scraped_at": "2026-12-28T01:44:58+0000",
+  "count": 1044,
   "courses": [
     {
       "key": "104731",
@@ -255,20 +255,6 @@
       "lng": null
     },
     {
-      "key": "104390",
-      "category": "WK Pool Plus",
-      "city": "Bütschwil",
-      "first_date": "2027-01-02",
-      "last_date": "2027-01-02",
-      "company": "SLRG Rüti",
-      "participation_max": 14,
-      "registered": 8,
-      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104390",
-      "canton": "SG",
-      "lat": 47.35878372192383,
-      "lng": 9.078749656677246
-    },
-    {
       "key": "104396",
       "category": "Brevet Basis Pool",
       "city": "Liestal",
@@ -346,7 +332,7 @@
       "last_date": "2027-01-04",
       "company": "SLRG Emmental",
       "participation_max": 20,
-      "registered": 6,
+      "registered": 7,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105567",
       "canton": "BE",
       "lat": 46.954750061035156,
@@ -920,7 +906,7 @@
       "last_date": "2027-01-11",
       "company": "SLRG Emmental",
       "participation_max": 13,
-      "registered": 5,
+      "registered": 6,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104968",
       "canton": "BE",
       "lat": 46.695247650146484,
@@ -4532,7 +4518,7 @@
       "last_date": "2027-03-06",
       "company": "SLRG Emmental",
       "participation_max": 12,
-      "registered": 3,
+      "registered": 6,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104450",
       "canton": "BE",
       "lat": 46.954750061035156,
@@ -14633,5 +14619,5 @@
       "lng": null
     }
   ],
-  "geocoded_at": "2026-12-27T21:08:31+0000"
+  "geocoded_at": "2026-12-28T01:44:58+0000"
 }
