@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-28T19:30:48+0000",
+  "scraped_at": "2026-12-29T02:38:40+0000",
   "count": 1043,
   "courses": [
     {
@@ -346,7 +346,7 @@
       "last_date": "2027-01-26",
       "company": "SLRG Sektion Muttenz",
       "participation_max": 24,
-      "registered": 4,
+      "registered": 5,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105289",
       "canton": "BL",
       "lat": 47.52326583862305,
@@ -2054,7 +2054,7 @@
       "last_date": "2027-01-27",
       "company": "SSS Lausanne",
       "participation_max": 20,
-      "registered": 2,
+      "registered": 3,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104787",
       "canton": "VD",
       "lat": 46.52865219116211,
@@ -3048,7 +3048,7 @@
       "last_date": "2027-03-12",
       "company": "SLRG Bielersee",
       "participation_max": 16,
-      "registered": 8,
+      "registered": 9,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=103249",
       "canton": "BE",
       "lat": 47.140377044677734,
@@ -6856,7 +6856,7 @@
       "last_date": "2027-04-17",
       "company": "SLRG Reiden",
       "participation_max": 16,
-      "registered": 2,
+      "registered": 3,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104571",
       "canton": "LU",
       "lat": 47.229347229003906,
@@ -7668,7 +7668,7 @@
       "last_date": "2027-04-25",
       "company": "SSS Porrentruy",
       "participation_max": 18,
-      "registered": 0,
+      "registered": 1,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105473",
       "canton": "JU",
       "lat": 47.42101287841797,
@@ -9768,7 +9768,7 @@
       "last_date": "2027-06-12",
       "company": "SLRG Region Nordwest",
       "participation_max": 24,
-      "registered": 6,
+      "registered": 7,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104676",
       "canton": "FR",
       "lat": 46.80337142944336,
@@ -14605,5 +14605,5 @@
       "lng": null
     }
   ],
-  "geocoded_at": "2026-12-28T19:30:49+0000"
+  "geocoded_at": "2026-12-29T02:38:40+0000"
 }
