@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-29T18:21:05+0000",
+  "scraped_at": "2026-12-29T23:58:09+0000",
   "count": 1042,
   "courses": [
     {
@@ -850,7 +850,7 @@
       "last_date": "2027-01-20",
       "company": "SSS Lausanne",
       "participation_max": 20,
-      "registered": 7,
+      "registered": 8,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104786",
       "canton": "VD",
       "lat": 46.52865219116211,
@@ -1788,7 +1788,7 @@
       "last_date": "2027-01-30",
       "company": "Schweizerischer Badmeisterverband SBV",
       "participation_max": 10,
-      "registered": 5,
+      "registered": 6,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104871",
       "canton": "AG",
       "lat": 47.47016525268555,
@@ -1830,7 +1830,7 @@
       "last_date": "2027-01-23",
       "company": "SSS Porrentruy",
       "participation_max": 12,
-      "registered": 1,
+      "registered": 2,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105465",
       "canton": "JU",
       "lat": 47.42101287841797,
@@ -2824,7 +2824,7 @@
       "last_date": "2027-02-07",
       "company": "SSS Porrentruy",
       "participation_max": 12,
-      "registered": 3,
+      "registered": 4,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105474",
       "canton": "JU",
       "lat": 47.42101287841797,
@@ -3734,7 +3734,7 @@
       "last_date": "2027-02-21",
       "company": "SSS Porrentruy",
       "participation_max": 16,
-      "registered": 2,
+      "registered": 3,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105488",
       "canton": "JU",
       "lat": 47.42101287841797,
@@ -6128,7 +6128,7 @@
       "last_date": "2027-04-19",
       "company": "SLRG Basel",
       "participation_max": 16,
-      "registered": 1,
+      "registered": 2,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104397",
       "canton": "BL",
       "lat": 47.483455657958984,
@@ -6366,7 +6366,7 @@
       "last_date": "2027-04-10",
       "company": "SLRG Region Ost",
       "participation_max": 28,
-      "registered": 15,
+      "registered": 16,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104123",
       "canton": "SH",
       "lat": 47.7188606262207,
@@ -6380,7 +6380,7 @@
       "last_date": "2027-04-10",
       "company": "SLRG Region Ost",
       "participation_max": 28,
-      "registered": 15,
+      "registered": 16,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104124",
       "canton": "SH",
       "lat": 47.7188606262207,
@@ -6394,7 +6394,7 @@
       "last_date": "2027-04-10",
       "company": "SLRG Region Ost",
       "participation_max": 28,
-      "registered": 13,
+      "registered": 14,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104125",
       "canton": "SH",
       "lat": 47.7188606262207,
@@ -6408,7 +6408,7 @@
       "last_date": "2027-04-10",
       "company": "SLRG Region Ost",
       "participation_max": 28,
-      "registered": 12,
+      "registered": 13,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104126",
       "canton": "SH",
       "lat": 47.7188606262207,
@@ -14591,5 +14591,5 @@
       "lng": null
     }
   ],
-  "geocoded_at": "2026-12-29T18:21:05+0000"
+  "geocoded_at": "2026-12-29T23:58:09+0000"
 }
