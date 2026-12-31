@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-12-31T15:49:13+0000",
-  "count": 1037,
+  "scraped_at": "2026-12-31T21:36:44+0000",
+  "count": 1036,
   "courses": [
     {
       "key": "104731",
@@ -183,20 +183,6 @@
       "canton": "BE",
       "lat": 46.954750061035156,
       "lng": 7.804457187652588
-    },
-    {
-      "key": "104302",
-      "category": "WK BLS-AED",
-      "city": "Charmey (Gruyère)",
-      "first_date": "2026-12-19",
-      "last_date": "2026-12-19",
-      "company": "SSS Charmey",
-      "participation_max": 12,
-      "registered": 10,
-      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104302",
-      "canton": "FR",
-      "lat": 46.62118148803711,
-      "lng": 7.161526203155518
     },
     {
       "key": "105201",
@@ -5330,7 +5316,7 @@
       "last_date": "2027-03-20",
       "company": "SLRG Zug",
       "participation_max": 8,
-      "registered": 3,
+      "registered": 4,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=103541",
       "canton": "ZG",
       "lat": 47.151554107666016,
@@ -5918,7 +5904,7 @@
       "last_date": "2027-04-04",
       "company": "SLRG Innerschwyz",
       "participation_max": 24,
-      "registered": 4,
+      "registered": 5,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104774",
       "canton": "VS",
       "lat": 46.288421630859375,
@@ -5932,7 +5918,7 @@
       "last_date": "2027-04-04",
       "company": "SLRG Innerschwyz",
       "participation_max": 24,
-      "registered": 4,
+      "registered": 5,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104775",
       "canton": "VS",
       "lat": 46.288421630859375,
@@ -7304,7 +7290,7 @@
       "last_date": "2027-04-22",
       "company": "SLRG Winterthur",
       "participation_max": 16,
-      "registered": 0,
+      "registered": 4,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104015",
       "canton": "ZH",
       "lat": 47.49905014038086,
@@ -7318,7 +7304,7 @@
       "last_date": "2027-04-22",
       "company": "SLRG Sektion Luzern",
       "participation_max": 6,
-      "registered": 1,
+      "registered": 3,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105015",
       "canton": null,
       "lat": null,
@@ -13492,7 +13478,7 @@
       "last_date": "2027-11-13",
       "company": "SSS Région Romande",
       "participation_max": 24,
-      "registered": 23,
+      "registered": 24,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=99115",
       "canton": "FR",
       "lat": 46.69870376586914,
@@ -14521,5 +14507,5 @@
       "lng": null
     }
   ],
-  "geocoded_at": "2026-12-31T15:49:13+0000"
+  "geocoded_at": "2026-12-31T21:36:44+0000"
 }
