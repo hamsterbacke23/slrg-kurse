@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-12-31T00:45:03+0000",
-  "count": 1038,
+  "scraped_at": "2026-12-31T07:29:51+0000",
+  "count": 1037,
   "courses": [
     {
       "key": "104731",
@@ -169,20 +169,6 @@
       "canton": null,
       "lat": null,
       "lng": null
-    },
-    {
-      "key": "105531",
-      "category": "WK BLS-AED",
-      "city": "Nyon",
-      "first_date": "2026-12-18",
-      "last_date": "2027-01-18",
-      "company": "SSS Genève",
-      "participation_max": 8,
-      "registered": 1,
-      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105531",
-      "canton": "VD",
-      "lat": 46.38344955444336,
-      "lng": 6.232627868652344
     },
     {
       "key": "103863",
@@ -1186,7 +1172,7 @@
       "last_date": "2027-01-17",
       "company": "SSS Genève",
       "participation_max": 16,
-      "registered": 16,
+      "registered": 15,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104838",
       "canton": "VD",
       "lat": 46.55949401855469,
@@ -1382,7 +1368,7 @@
       "last_date": "2027-01-18",
       "company": "SSS Genève",
       "participation_max": 8,
-      "registered": 0,
+      "registered": 1,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105487",
       "canton": "GE",
       "lat": 46.16372299194336,
@@ -2096,7 +2082,7 @@
       "last_date": "2027-01-26",
       "company": "SLRG Emmental",
       "participation_max": 12,
-      "registered": 0,
+      "registered": 1,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105547",
       "canton": "BE",
       "lat": 46.954750061035156,
@@ -5498,7 +5484,7 @@
       "last_date": "2027-03-20",
       "company": "SLRG Freiamt-Reusstal",
       "participation_max": 24,
-      "registered": 4,
+      "registered": 5,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105549",
       "canton": "ZH",
       "lat": 47.26207733154297,
@@ -7402,7 +7388,7 @@
       "last_date": "2027-04-24",
       "company": "SLRG Emmental",
       "participation_max": 12,
-      "registered": 4,
+      "registered": 5,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104453",
       "canton": "BE",
       "lat": 46.954750061035156,
@@ -14535,5 +14521,5 @@
       "lng": null
     }
   ],
-  "geocoded_at": "2026-12-31T00:45:03+0000"
+  "geocoded_at": "2026-12-31T07:29:51+0000"
 }
