@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2027-01-01T02:15:36+0000",
-  "count": 1035,
+  "scraped_at": "2027-01-01T10:21:58+0000",
+  "count": 1060,
   "courses": [
     {
       "key": "103185",
@@ -407,34 +407,6 @@
       "canton": "VS",
       "lat": 46.21693801879883,
       "lng": 7.342846393585205
-    },
-    {
-      "key": "105427",
-      "category": "Brevet Basis Pool",
-      "city": "Carouge GE",
-      "first_date": "2027-01-07",
-      "last_date": "2027-01-07",
-      "company": "Swimsports",
-      "participation_max": 12,
-      "registered": 0,
-      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105427",
-      "canton": "GE",
-      "lat": 46.17959213256836,
-      "lng": 6.14238977432251
-    },
-    {
-      "key": "105428",
-      "category": "WK Pool Plus",
-      "city": "Carouge GE",
-      "first_date": "2027-01-07",
-      "last_date": "2027-01-07",
-      "company": "Swimsports",
-      "participation_max": 12,
-      "registered": 0,
-      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105428",
-      "canton": "GE",
-      "lat": 46.17959213256836,
-      "lng": 6.14238977432251
     },
     {
       "key": "103595",
@@ -1872,7 +1844,7 @@
       "last_date": "2027-01-24",
       "company": "SSS Paradiso",
       "participation_max": 10,
-      "registered": 0,
+      "registered": 1,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105565",
       "canton": "TI",
       "lat": 45.98849105834961,
@@ -2152,7 +2124,7 @@
       "last_date": "2027-01-30",
       "company": "SLRG Mittelrheintal",
       "participation_max": 12,
-      "registered": 6,
+      "registered": 5,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105364",
       "canton": "SG",
       "lat": 47.396480560302734,
@@ -4511,6 +4483,34 @@
       "lng": 6.633546829223633
     },
     {
+      "key": "105442",
+      "category": "Modul BLS-AED",
+      "city": "St-Cergue",
+      "first_date": "2027-03-06",
+      "last_date": "2027-03-06",
+      "company": "SSS La Côte",
+      "participation_max": 24,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105442",
+      "canton": "VD",
+      "lat": 46.45172882080078,
+      "lng": 6.129065990447998
+    },
+    {
+      "key": "105443",
+      "category": "WK BLS-AED",
+      "city": "St-Cergue",
+      "first_date": "2027-03-06",
+      "last_date": "2027-03-06",
+      "company": "SSS La Côte",
+      "participation_max": 24,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105443",
+      "canton": "VD",
+      "lat": 46.45172882080078,
+      "lng": 6.129065990447998
+    },
+    {
       "key": "103890",
       "category": "Brevet Plus Pool",
       "city": "Opfikon",
@@ -4581,6 +4581,20 @@
       "lng": 8.824080467224121
     },
     {
+      "key": "105444",
+      "category": "Brevet Basis Pool",
+      "city": "Chéserex",
+      "first_date": "2027-03-07",
+      "last_date": "2027-03-07",
+      "company": "SSS La Côte",
+      "participation_max": 24,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105444",
+      "canton": "VD",
+      "lat": 46.41075134277344,
+      "lng": 6.148205280303955
+    },
+    {
       "key": "105479",
       "category": "WK BLS-AED",
       "city": "Porrentruy",
@@ -4635,6 +4649,20 @@
       "canton": null,
       "lat": null,
       "lng": null
+    },
+    {
+      "key": "105445",
+      "category": "WK Pool Plus",
+      "city": "Coppet",
+      "first_date": "2027-03-08",
+      "last_date": "2027-03-08",
+      "company": "SSS La Côte",
+      "participation_max": 12,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105445",
+      "canton": "VD",
+      "lat": 46.3162727355957,
+      "lng": 6.202526569366455
     },
     {
       "key": "105078",
@@ -5013,6 +5041,20 @@
       "canton": "ZG",
       "lat": 47.127777099609375,
       "lng": 8.643309593200684
+    },
+    {
+      "key": "105446",
+      "category": "Brevet Pro Pool",
+      "city": "Chéserex",
+      "first_date": "2027-03-14",
+      "last_date": "2027-03-14",
+      "company": "SSS La Côte",
+      "participation_max": 24,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105446",
+      "canton": "VD",
+      "lat": 46.41075134277344,
+      "lng": 6.148205280303955
     },
     {
       "key": "105472",
@@ -5559,6 +5601,48 @@
       "canton": "VD",
       "lat": 46.637760162353516,
       "lng": 6.635008811950684
+    },
+    {
+      "key": "105448",
+      "category": "WK Pool Pro",
+      "city": "Coppet",
+      "first_date": "2027-03-21",
+      "last_date": "2027-03-21",
+      "company": "SSS La Côte",
+      "participation_max": 24,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105448",
+      "canton": "VD",
+      "lat": 46.3162727355957,
+      "lng": 6.202526569366455
+    },
+    {
+      "key": "105449",
+      "category": "WK BLS-AED",
+      "city": "Coppet",
+      "first_date": "2027-03-21",
+      "last_date": "2027-03-21",
+      "company": "SSS La Côte",
+      "participation_max": 24,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105449",
+      "canton": "VD",
+      "lat": 46.3162727355957,
+      "lng": 6.202526569366455
+    },
+    {
+      "key": "105515",
+      "category": "WK Pool Plus",
+      "city": "Coppet",
+      "first_date": "2027-03-21",
+      "last_date": "2027-03-21",
+      "company": "SSS La Côte",
+      "participation_max": 12,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105515",
+      "canton": "VD",
+      "lat": 46.3162727355957,
+      "lng": 6.202526569366455
     },
     {
       "key": "105522",
@@ -6443,6 +6527,20 @@
       "lng": 7.420684814453125
     },
     {
+      "key": "105559",
+      "category": "WK BLS-AED",
+      "city": "",
+      "first_date": "2027-04-10",
+      "last_date": "2027-04-10",
+      "company": "SLRG Bielersee",
+      "participation_max": 8,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105559",
+      "canton": null,
+      "lat": null,
+      "lng": null
+    },
+    {
       "key": "105575",
       "category": "Brevet Basis Pool",
       "city": "Aeschi b. Spiez",
@@ -6786,7 +6884,7 @@
       "last_date": "2027-04-15",
       "company": "SLRG Sektion Luzern",
       "participation_max": 12,
-      "registered": 0,
+      "registered": 1,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104942",
       "canton": null,
       "lat": null,
@@ -6800,7 +6898,7 @@
       "last_date": "2027-04-15",
       "company": "SLRG Sektion Luzern",
       "participation_max": 2,
-      "registered": 0,
+      "registered": 1,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104943",
       "canton": "LU",
       "lat": 47.05473327636719,
@@ -7099,6 +7197,20 @@
       "canton": "VD",
       "lat": 46.47169876098633,
       "lng": 6.87440824508667
+    },
+    {
+      "key": "105452",
+      "category": "Brevet Basis Pool",
+      "city": "Grand-Lancy",
+      "first_date": "2027-04-18",
+      "last_date": "2027-04-18",
+      "company": "SSS La Côte",
+      "participation_max": 24,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105452",
+      "canton": "GE",
+      "lat": 46.18354034423828,
+      "lng": 6.120214939117432
     },
     {
       "key": "105470",
@@ -8599,6 +8711,34 @@
       "lng": 7.174732685089111
     },
     {
+      "key": "105509",
+      "category": "Modul Fluss",
+      "city": "Vessy",
+      "first_date": "2027-05-22",
+      "last_date": "2027-05-23",
+      "company": "SSS La Côte",
+      "participation_max": 8,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105509",
+      "canton": "GE",
+      "lat": 46.178306579589844,
+      "lng": 6.16977071762085
+    },
+    {
+      "key": "105512",
+      "category": "Modul See",
+      "city": "Rolle",
+      "first_date": "2027-05-22",
+      "last_date": "2027-06-12",
+      "company": "SSS La Côte",
+      "participation_max": 36,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105512",
+      "canton": "VD",
+      "lat": 46.42595672607422,
+      "lng": 6.34889030456543
+    },
+    {
       "key": "103513",
       "category": "WK See",
       "city": "Zug",
@@ -8681,6 +8821,20 @@
       "canton": "JU",
       "lat": 47.42101287841797,
       "lng": 7.06839656829834
+    },
+    {
+      "key": "105511",
+      "category": "WK Fluss",
+      "city": "Vessy",
+      "first_date": "2027-05-23",
+      "last_date": "2027-05-23",
+      "company": "SSS La Côte",
+      "participation_max": 8,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105511",
+      "canton": "GE",
+      "lat": 46.178306579589844,
+      "lng": 6.16977071762085
     },
     {
       "key": "104404",
@@ -9005,6 +9159,20 @@
       "lng": 7.590269565582275
     },
     {
+      "key": "105388",
+      "category": "Brevet Pro Pool",
+      "city": "Nidau",
+      "first_date": "2027-05-29",
+      "last_date": "2027-05-30",
+      "company": "SLRG Grenchen",
+      "participation_max": 20,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105388",
+      "canton": "BE",
+      "lat": 47.12384033203125,
+      "lng": 7.239261627197266
+    },
+    {
       "key": "103515",
       "category": "WK Fluss",
       "city": "Luzern",
@@ -9045,6 +9213,20 @@
       "canton": "BE",
       "lat": 47.056617736816406,
       "lng": 7.617252826690674
+    },
+    {
+      "key": "105389",
+      "category": "WK Pool Pro",
+      "city": "Nidau",
+      "first_date": "2027-05-30",
+      "last_date": "2027-05-30",
+      "company": "SLRG Grenchen",
+      "participation_max": 20,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105389",
+      "canton": "BE",
+      "lat": 47.12384033203125,
+      "lng": 7.239261627197266
     },
     {
       "key": "104332",
@@ -9733,6 +9915,20 @@
       "lng": 9.347698211669922
     },
     {
+      "key": "105390",
+      "category": "Brevet Basis Pool",
+      "city": "Nidau",
+      "first_date": "2027-06-12",
+      "last_date": "2027-06-12",
+      "company": "SLRG Grenchen",
+      "participation_max": 40,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105390",
+      "canton": "BE",
+      "lat": 47.12384033203125,
+      "lng": 7.239261627197266
+    },
+    {
       "key": "105414",
       "category": "Brevet Plus Pool",
       "city": "Arbon",
@@ -9745,6 +9941,34 @@
       "canton": "TG",
       "lat": 47.51548385620117,
       "lng": 9.425399780273438
+    },
+    {
+      "key": "105513",
+      "category": "WK See",
+      "city": "Rolle",
+      "first_date": "2027-06-12",
+      "last_date": "2027-06-12",
+      "company": "SSS La Côte",
+      "participation_max": 20,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105513",
+      "canton": "VD",
+      "lat": 46.42595672607422,
+      "lng": 6.34889030456543
+    },
+    {
+      "key": "105514",
+      "category": "WK See",
+      "city": "Rolle",
+      "first_date": "2027-06-12",
+      "last_date": "2027-06-12",
+      "company": "SSS La Côte",
+      "participation_max": 24,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105514",
+      "canton": "VD",
+      "lat": 46.42595672607422,
+      "lng": 6.34889030456543
     },
     {
       "key": "103747",
@@ -9857,6 +10081,34 @@
       "canton": "AG",
       "lat": 47.41796112060547,
       "lng": 8.362970352172852
+    },
+    {
+      "key": "105391",
+      "category": "Brevet Plus Pool",
+      "city": "Nidau",
+      "first_date": "2027-06-13",
+      "last_date": "2027-06-13",
+      "company": "SLRG Grenchen",
+      "participation_max": 30,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105391",
+      "canton": "BE",
+      "lat": 47.12384033203125,
+      "lng": 7.239261627197266
+    },
+    {
+      "key": "105392",
+      "category": "WK Pool Basis",
+      "city": "Nidau",
+      "first_date": "2027-06-13",
+      "last_date": "2027-06-13",
+      "company": "SLRG Grenchen",
+      "participation_max": 20,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105392",
+      "canton": "BE",
+      "lat": 47.12384033203125,
+      "lng": 7.239261627197266
     },
     {
       "key": "105041",
@@ -10221,6 +10473,20 @@
       "canton": "AG",
       "lat": 47.41796112060547,
       "lng": 8.362970352172852
+    },
+    {
+      "key": "105453",
+      "category": "Brevet Basis Pool",
+      "city": "Grand-Lancy",
+      "first_date": "2027-06-20",
+      "last_date": "2027-06-20",
+      "company": "SSS La Côte",
+      "participation_max": 24,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105453",
+      "canton": "GE",
+      "lat": 46.18354034423828,
+      "lng": 6.120214939117432
     },
     {
       "key": "104864",
@@ -11133,6 +11399,34 @@
       "lng": 9.425399780273438
     },
     {
+      "key": "105455",
+      "category": "Modul BLS-AED",
+      "city": "St-Cergue",
+      "first_date": "2027-08-21",
+      "last_date": "2027-08-21",
+      "company": "SSS La Côte",
+      "participation_max": 24,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105455",
+      "canton": "VD",
+      "lat": 46.45172882080078,
+      "lng": 6.129065990447998
+    },
+    {
+      "key": "105456",
+      "category": "WK BLS-AED",
+      "city": "St-Cergue",
+      "first_date": "2027-08-21",
+      "last_date": "2027-08-21",
+      "company": "SSS La Côte",
+      "participation_max": 24,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105456",
+      "canton": "VD",
+      "lat": 46.45172882080078,
+      "lng": 6.129065990447998
+    },
+    {
       "key": "103992",
       "category": "Brevet Basis Pool",
       "city": "Opfikon",
@@ -11215,6 +11509,20 @@
       "canton": "AG",
       "lat": 47.41796112060547,
       "lng": 8.362970352172852
+    },
+    {
+      "key": "105457",
+      "category": "Brevet Basis Pool",
+      "city": "Grand-Lancy",
+      "first_date": "2027-08-22",
+      "last_date": "2027-08-22",
+      "company": "SSS La Côte",
+      "participation_max": 24,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105457",
+      "canton": "GE",
+      "lat": 46.18354034423828,
+      "lng": 6.120214939117432
     },
     {
       "key": "105187",
@@ -11651,6 +11959,20 @@
       "lng": 8.521272659301758
     },
     {
+      "key": "105458",
+      "category": "Brevet Basis Pool",
+      "city": "Bassins",
+      "first_date": "2027-09-05",
+      "last_date": "2027-09-05",
+      "company": "SSS La Côte",
+      "participation_max": 24,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105458",
+      "canton": "VD",
+      "lat": 46.48714828491211,
+      "lng": 6.191864967346191
+    },
+    {
       "key": "104935",
       "category": "Modul BLS-AED",
       "city": "Luzern",
@@ -11915,6 +12237,20 @@
       "canton": null,
       "lat": null,
       "lng": null
+    },
+    {
+      "key": "105462",
+      "category": "Brevet Plus Pool",
+      "city": "Bassins",
+      "first_date": "2027-09-12",
+      "last_date": "2027-09-12",
+      "company": "SSS La Côte",
+      "participation_max": 24,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105462",
+      "canton": "VD",
+      "lat": 46.48714828491211,
+      "lng": 6.191864967346191
     },
     {
       "key": "104112",
@@ -12321,6 +12657,20 @@
       "canton": "BL",
       "lat": 47.51921463012695,
       "lng": 7.545316219329834
+    },
+    {
+      "key": "105516",
+      "category": "Jugendbrevet",
+      "city": "Coppet",
+      "first_date": "2027-09-27",
+      "last_date": "2027-12-20",
+      "company": "SSS La Côte",
+      "participation_max": 8,
+      "registered": 0,
+      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105516",
+      "canton": "VD",
+      "lat": 46.3162727355957,
+      "lng": 6.202526569366455
     },
     {
       "key": "105188",
@@ -14493,5 +14843,5 @@
       "lng": null
     }
   ],
-  "geocoded_at": "2027-01-01T02:15:36+0000"
+  "geocoded_at": "2027-01-01T10:21:59+0000"
 }
