@@ -1,21 +1,7 @@
 {
-  "scraped_at": "2026-12-31T21:36:44+0000",
-  "count": 1036,
+  "scraped_at": "2027-01-01T02:15:36+0000",
+  "count": 1035,
   "courses": [
-    {
-      "key": "104731",
-      "category": "Jugendbrevet",
-      "city": "",
-      "first_date": "2026-08-17",
-      "last_date": "2026-12-11",
-      "company": "SLRG Sektion Sempachersee",
-      "participation_max": 16,
-      "registered": 11,
-      "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104731",
-      "canton": null,
-      "lat": null,
-      "lng": null
-    },
     {
       "key": "103185",
       "category": "Jugendbrevet",
@@ -14507,5 +14493,5 @@
       "lng": null
     }
   ],
-  "geocoded_at": "2026-12-31T21:36:44+0000"
+  "geocoded_at": "2027-01-01T02:15:36+0000"
 }
