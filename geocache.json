@@ -13,6 +13,12 @@
     "lat": 47.39103698730469,
     "lng": 8.046090126037598
   },
+  "Aarberg": {
+    "canton": "BE",
+    "label": "Aarberg (BE)",
+    "lat": 47.04436492919922,
+    "lng": 7.283005237579346
+  },
   "Adelboden": {
     "canton": "BE",
     "label": "Adelboden (BE)",
