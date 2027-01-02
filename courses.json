@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2027-01-01T18:36:22+0000",
+  "scraped_at": "2027-01-02T00:18:37+0000",
   "count": 1064,
   "courses": [
     {
@@ -2040,7 +2040,7 @@
       "last_date": "2027-01-27",
       "company": "SLRG Basel",
       "participation_max": 12,
-      "registered": 11,
+      "registered": 12,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104394",
       "canton": "BL",
       "lat": 47.483455657958984,
@@ -3860,7 +3860,7 @@
       "last_date": "2027-02-23",
       "company": "SSS Genève",
       "participation_max": 12,
-      "registered": 0,
+      "registered": 1,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=105520",
       "canton": "GE",
       "lat": 46.16372299194336,
@@ -6338,7 +6338,7 @@
       "last_date": "2027-04-10",
       "company": "SLRG Region Ost",
       "participation_max": 28,
-      "registered": 16,
+      "registered": 17,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104123",
       "canton": "SH",
       "lat": 47.7188606262207,
@@ -6352,7 +6352,7 @@
       "last_date": "2027-04-10",
       "company": "SLRG Region Ost",
       "participation_max": 28,
-      "registered": 16,
+      "registered": 17,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104124",
       "canton": "SH",
       "lat": 47.7188606262207,
@@ -6366,7 +6366,7 @@
       "last_date": "2027-04-10",
       "company": "SLRG Region Ost",
       "participation_max": 28,
-      "registered": 14,
+      "registered": 15,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104125",
       "canton": "SH",
       "lat": 47.7188606262207,
@@ -6380,7 +6380,7 @@
       "last_date": "2027-04-10",
       "company": "SLRG Region Ost",
       "participation_max": 28,
-      "registered": 13,
+      "registered": 14,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104126",
       "canton": "SH",
       "lat": 47.7188606262207,
@@ -6618,7 +6618,7 @@
       "last_date": "2027-04-11",
       "company": "SLRG Region Ost",
       "participation_max": 12,
-      "registered": 3,
+      "registered": 4,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104128",
       "canton": "SH",
       "lat": 47.7188606262207,
@@ -6632,7 +6632,7 @@
       "last_date": "2027-04-11",
       "company": "SLRG Region Ost",
       "participation_max": 16,
-      "registered": 6,
+      "registered": 7,
       "url": "https://ausbildung.slrg.ch/Kurskalender#detail&key=104129",
       "canton": "TG",
       "lat": 47.64158630371094,
@@ -14899,5 +14899,5 @@
       "lng": null
     }
   ],
-  "geocoded_at": "2027-01-01T18:36:23+0000"
+  "geocoded_at": "2027-01-02T00:18:37+0000"
 }
